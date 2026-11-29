@@ -200,14 +200,6 @@
     <summary>TrustSecAI 2027 — Delft (Netherlands) — 13/04/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:24bc57047f8fb3dd</id>
-    <title>Kubernetes Community Days KCD Hangzhou 2026 — Hangzhou (China) — 28/11/2026</title>
-    <link href="https://community2.cncf.io/events/details/cncf-kcd-hangzhou-presents-kcd-hangzhou-2026/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>Kubernetes Community Days KCD Hangzhou 2026 — Hangzhou (China) — 28/11/2026</summary>
-  </entry>
-  <entry>
     <id>urn:developers-events:1ee3c6f80ef985de</id>
     <title>Arcasiles Community Talks 2027 — Madrid (Spain) — 01/11/2027</title>
     <link href="https://arcasiles.com"/>
@@ -246,5 +238,13 @@
     <published>2026-11-21T19:24:07Z</published>
     <updated>2026-11-21T19:24:07Z</updated>
     <summary>BSides OT UK 2027 — Manchester (UK) — 09/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:5681eb68fe86d762</id>
+    <title>DevFest Stockholm — Stockholm (Sweden) — 05/02/2027</title>
+    <link href="https://www.devfest-stockholm.com/"/>
+    <published>2026-11-21T19:24:07Z</published>
+    <updated>2026-11-21T19:24:07Z</updated>
+    <summary>DevFest Stockholm — Stockholm (Sweden) — 05/02/2027</summary>
   </entry>
 </feed>

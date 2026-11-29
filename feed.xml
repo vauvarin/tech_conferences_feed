@@ -2,11 +2,51 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-11-27T23:30:26Z</updated>
+  <updated>2026-11-29T17:57:01Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:dcd4df9dba4a5483</id>
+    <title>DevFest Morocco 26 — Benguerir (Morocco) — 19/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-marrakesh-presents-devfest-morocco-26/"/>
+    <published>2026-11-29T17:57:01Z</published>
+    <updated>2026-11-29T17:57:01Z</updated>
+    <summary>DevFest Morocco 26 — Benguerir (Morocco) — 19/12/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:d90ad4820fc68e65</id>
+    <title>OffensiveCon Tokyo 2027 — Tokyo (Japan) — 27/10/2027</title>
+    <link href="https://pretalx.com/offensivecon27-tokyo/"/>
+    <published>2026-11-29T17:57:01Z</published>
+    <updated>2026-11-29T17:57:01Z</updated>
+    <summary>OffensiveCon Tokyo 2027 — Tokyo (Japan) — 27/10/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:bcb932c566e26b6b</id>
+    <title>Agile France 2027 — Paris (France) — 18/03/2027</title>
+    <link href="https://2027.conf.agile-france.org/"/>
+    <published>2026-11-29T17:57:01Z</published>
+    <updated>2026-11-29T17:57:01Z</updated>
+    <summary>Agile France 2027 — Paris (France) — 18/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:6d473506aa20b816</id>
+    <title>GDG TECHMAS 2026 — Qarshi (Uzbekistan) — 15/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-qarshi-presents-gdg-techmas-2026-new-year-of-innovation/"/>
+    <published>2026-11-29T17:57:01Z</published>
+    <updated>2026-11-29T17:57:01Z</updated>
+    <summary>GDG TECHMAS 2026 — Qarshi (Uzbekistan) — 15/12/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:058fdeb9cbca6f2c</id>
+    <title>Advanced Computing User Day 2026 — Amsterdam (Netherlands) — 08/12/2026</title>
+    <link href="https://www.surf.nl/en/agenda/advanced-computing-user-day"/>
+    <published>2026-11-29T17:57:01Z</published>
+    <updated>2026-11-29T17:57:01Z</updated>
+    <summary>Advanced Computing User Day 2026 — Amsterdam (Netherlands) — 08/12/2026</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:e7c5eb802eac93ec</id>
     <title>Embedded Open Source Summit North America — Vancouver, BC (Canada) — 17/05/2027</title>
@@ -206,45 +246,5 @@
     <published>2026-11-22T19:47:42Z</published>
     <updated>2026-11-22T19:47:42Z</updated>
     <summary>Arcasiles Community Talks 2027 — Madrid (Spain) — 01/11/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:19eac3e70159e989</id>
-    <title>F.E.X Edition 1 2027 — Vijayawada (India) — 30/01/2027</title>
-    <link href="https://fex.aquesa-solutions.com/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>F.E.X Edition 1 2027 — Vijayawada (India) — 30/01/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:05ed3a04026b4337</id>
-    <title>Boise Code Camp 2027 — Boise, ID (USA) — 01/05/2027</title>
-    <link href="https://www.boisecodecamp.com"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>Boise Code Camp 2027 — Boise, ID (USA) — 01/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:ba7ac78659ae8413</id>
-    <title>Berlin Buzzwords 2027 — Berlin (Germany) — 13/06/2027</title>
-    <link href="https://berlinbuzzwords.de/"/>
-    <published>2026-11-21T19:24:07Z</published>
-    <updated>2026-11-21T19:24:07Z</updated>
-    <summary>Berlin Buzzwords 2027 — Berlin (Germany) — 13/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:70b24366e9cf2af1</id>
-    <title>BSides OT UK 2027 — Manchester (UK) — 09/04/2027</title>
-    <link href="https://bsidesot.uk/"/>
-    <published>2026-11-21T19:24:07Z</published>
-    <updated>2026-11-21T19:24:07Z</updated>
-    <summary>BSides OT UK 2027 — Manchester (UK) — 09/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:5681eb68fe86d762</id>
-    <title>DevFest Stockholm — Stockholm (Sweden) — 05/02/2027</title>
-    <link href="https://www.devfest-stockholm.com/"/>
-    <published>2026-11-21T19:24:07Z</published>
-    <updated>2026-11-21T19:24:07Z</updated>
-    <summary>DevFest Stockholm — Stockholm (Sweden) — 05/02/2027</summary>
   </entry>
 </feed>

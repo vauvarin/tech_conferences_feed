@@ -2157,6 +2157,13 @@
    "title": "F.E.X Edition 1 2027",
    "url": "https://fex.aquesa-solutions.com/"
   },
+  "19eb4a55fba74931": {
+   "first_seen": "2026-12-01T05:52:07Z",
+   "place": "Paris (France)",
+   "start": "2027-05-28",
+   "title": "NG Baguette Conf 2027",
+   "url": "https://ngbaguette.angulardevs.fr/en/"
+  },
   "19ed9f37471336f9": {
    "first_seen": "baseline",
    "place": "Lima (Peru)",
@@ -12363,6 +12370,13 @@
    "title": "Code BEAM Europe 2026",
    "url": "https://codebeameurope.com/"
   },
+  "9d1fabac769b456c": {
+   "first_seen": "2026-12-01T05:52:07Z",
+   "place": "Online",
+   "start": "2027-02-02",
+   "title": "Quarkus:Dev",
+   "url": "https://github.com/quarkusio/quarkus/discussions/57248"
+  },
   "9d2450911b4da069": {
    "first_seen": "baseline",
    "place": "London (UK)",
@@ -17200,6 +17214,13 @@
    "title": "ArgoCon Europe",
    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/"
   },
+  "de30c0d4893a8df9": {
+   "first_seen": "2026-12-01T05:52:07Z",
+   "place": "Gdansk (Poland)",
+   "start": "2026-12-10",
+   "title": "Developers vPub 0x13",
+   "url": "https://3mdeb.com/"
+  },
   "de34d6c5a377bd96": {
    "first_seen": "baseline",
    "place": "Sofia (Bulgaria)",
@@ -17647,6 +17668,13 @@
    "start": "2026-02-27",
    "title": "THE DEV SUMMIT 2026",
    "url": "https://the-developers-summit.vercel.app"
+  },
+  "e326efd16d192133": {
+   "first_seen": "2026-12-01T05:52:07Z",
+   "place": "Online",
+   "start": "2026-12-12",
+   "title": "GHI-Con 2026",
+   "url": "https://www.eventbrite.com/e/ghi-con-2026-tickets-1987832439337"
   },
   "e3298a1bd9cbbcca": {
    "first_seen": "baseline",

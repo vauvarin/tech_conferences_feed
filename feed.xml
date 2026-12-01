@@ -2,11 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-11-29T17:57:01Z</updated>
+  <updated>2026-12-01T05:52:07Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:e326efd16d192133</id>
+    <title>GHI-Con 2026 — Online — 12/12/2026</title>
+    <link href="https://www.eventbrite.com/e/ghi-con-2026-tickets-1987832439337"/>
+    <published>2026-12-01T05:52:07Z</published>
+    <updated>2026-12-01T05:52:07Z</updated>
+    <summary>GHI-Con 2026 — Online — 12/12/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:de30c0d4893a8df9</id>
+    <title>Developers vPub 0x13 — Gdansk (Poland) — 10/12/2026</title>
+    <link href="https://3mdeb.com/"/>
+    <published>2026-12-01T05:52:07Z</published>
+    <updated>2026-12-01T05:52:07Z</updated>
+    <summary>Developers vPub 0x13 — Gdansk (Poland) — 10/12/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:9d1fabac769b456c</id>
+    <title>Quarkus:Dev — Online — 02/02/2027</title>
+    <link href="https://github.com/quarkusio/quarkus/discussions/57248"/>
+    <published>2026-12-01T05:52:07Z</published>
+    <updated>2026-12-01T05:52:07Z</updated>
+    <summary>Quarkus:Dev — Online — 02/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:19eb4a55fba74931</id>
+    <title>NG Baguette Conf 2027 — Paris (France) — 28/05/2027</title>
+    <link href="https://ngbaguette.angulardevs.fr/en/"/>
+    <published>2026-12-01T05:52:07Z</published>
+    <updated>2026-12-01T05:52:07Z</updated>
+    <summary>NG Baguette Conf 2027 — Paris (France) — 28/05/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:dcd4df9dba4a5483</id>
     <title>DevFest Morocco 26 — Benguerir (Morocco) — 19/12/2026</title>
@@ -214,37 +246,5 @@
     <published>2026-11-22T19:47:42Z</published>
     <updated>2026-11-22T19:47:42Z</updated>
     <summary>Devopsdays bogota — Bogotá (Colombia) — 22/10/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:499958ac38bed137</id>
-    <title>Devopsdays Baltimore — Baltimore, MD (USA) — 18/05/2027</title>
-    <link href="https://devopsdays.org/events/2027-baltimore"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>Devopsdays Baltimore — Baltimore, MD (USA) — 18/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3cdbae272bf32876</id>
-    <title>AWS Community Summit 2027 — Manchester (UK) — 30/09/2027</title>
-    <link href="https://www.comsum.co.uk"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>AWS Community Summit 2027 — Manchester (UK) — 30/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3152613ded62f080</id>
-    <title>TrustSecAI 2027 — Delft (Netherlands) — 13/04/2027</title>
-    <link href="https://cs-conferences.acadiau.ca/ant-27/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>TrustSecAI 2027 — Delft (Netherlands) — 13/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:1ee3c6f80ef985de</id>
-    <title>Arcasiles Community Talks 2027 — Madrid (Spain) — 01/11/2027</title>
-    <link href="https://arcasiles.com"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>Arcasiles Community Talks 2027 — Madrid (Spain) — 01/11/2027</summary>
   </entry>
 </feed>

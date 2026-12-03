@@ -2,249 +2,249 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-01T05:52:07Z</updated>
+  <updated>2026-12-03T02:33:44Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
   <entry>
-    <id>urn:developers-events:e326efd16d192133</id>
-    <title>GHI-Con 2026 — Online — 12/12/2026</title>
-    <link href="https://www.eventbrite.com/e/ghi-con-2026-tickets-1987832439337"/>
-    <published>2026-12-01T05:52:07Z</published>
-    <updated>2026-12-01T05:52:07Z</updated>
-    <summary>GHI-Con 2026 — Online — 12/12/2026</summary>
+    <id>urn:developers-events:fd4db1ed2399a337</id>
+    <title>PGConf.DE 2027 — Essen (Germany) — 13/04/2027</title>
+    <link href="https://2027.pgconf.de/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>PGConf.DE 2027 — Essen (Germany) — 13/04/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:de30c0d4893a8df9</id>
-    <title>Developers vPub 0x13 — Gdansk (Poland) — 10/12/2026</title>
-    <link href="https://3mdeb.com/"/>
-    <published>2026-12-01T05:52:07Z</published>
-    <updated>2026-12-01T05:52:07Z</updated>
-    <summary>Developers vPub 0x13 — Gdansk (Poland) — 10/12/2026</summary>
+    <id>urn:developers-events:fa60575656017c0d</id>
+    <title>Global AI Bootcamp 2027 Valencia — Valencia (Spain) — 06/03/2027</title>
+    <link href="https://globalai.community/e/4gqz0wm2"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Global AI Bootcamp 2027 Valencia — Valencia (Spain) — 06/03/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:9d1fabac769b456c</id>
-    <title>Quarkus:Dev — Online — 02/02/2027</title>
-    <link href="https://github.com/quarkusio/quarkus/discussions/57248"/>
-    <published>2026-12-01T05:52:07Z</published>
-    <updated>2026-12-01T05:52:07Z</updated>
-    <summary>Quarkus:Dev — Online — 02/02/2027</summary>
+    <id>urn:developers-events:f34090bf21c839cc</id>
+    <title>FOSDEM PGDay 2027 — Brussels (Belgium) — 28/01/2027</title>
+    <link href="https://2027.fosdempgday.org/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>FOSDEM PGDay 2027 — Brussels (Belgium) — 28/01/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:19eb4a55fba74931</id>
-    <title>NG Baguette Conf 2027 — Paris (France) — 28/05/2027</title>
-    <link href="https://ngbaguette.angulardevs.fr/en/"/>
-    <published>2026-12-01T05:52:07Z</published>
-    <updated>2026-12-01T05:52:07Z</updated>
-    <summary>NG Baguette Conf 2027 — Paris (France) — 28/05/2027</summary>
+    <id>urn:developers-events:ed3aa82c1b58a542</id>
+    <title>POSETTE: An Event for Postgres 2027 — Online — 30/03/2027</title>
+    <link href="https://posetteconf.com/2027/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>POSETTE: An Event for Postgres 2027 — Online — 30/03/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:dcd4df9dba4a5483</id>
-    <title>DevFest Morocco 26 — Benguerir (Morocco) — 19/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-marrakesh-presents-devfest-morocco-26/"/>
-    <published>2026-11-29T17:57:01Z</published>
-    <updated>2026-11-29T17:57:01Z</updated>
-    <summary>DevFest Morocco 26 — Benguerir (Morocco) — 19/12/2026</summary>
+    <id>urn:developers-events:e77882d1de42c246</id>
+    <title>GopherConAU 2027 — Sydney (Australia) — 10/11/2027</title>
+    <link href="https://gophercon.com.au/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>GopherConAU 2027 — Sydney (Australia) — 10/11/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:d90ad4820fc68e65</id>
-    <title>OffensiveCon Tokyo 2027 — Tokyo (Japan) — 27/10/2027</title>
-    <link href="https://pretalx.com/offensivecon27-tokyo/"/>
-    <published>2026-11-29T17:57:01Z</published>
-    <updated>2026-11-29T17:57:01Z</updated>
-    <summary>OffensiveCon Tokyo 2027 — Tokyo (Japan) — 27/10/2027</summary>
+    <id>urn:developers-events:e6abf5d74dc4496d</id>
+    <title>DevFest Machala 2026 — Machala (Ecuador) — 11/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-machala-presents-devfest-machala-2026/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>DevFest Machala 2026 — Machala (Ecuador) — 11/12/2026</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:bcb932c566e26b6b</id>
-    <title>Agile France 2027 — Paris (France) — 18/03/2027</title>
-    <link href="https://2027.conf.agile-france.org/"/>
-    <published>2026-11-29T17:57:01Z</published>
-    <updated>2026-11-29T17:57:01Z</updated>
-    <summary>Agile France 2027 — Paris (France) — 18/03/2027</summary>
+    <id>urn:developers-events:e0b48a6df0e6e2f1</id>
+    <title>CERN PGDay 2027 — Geneva (Switzerland) — 12/02/2027</title>
+    <link href="https://www.swisspug.org/cern-pgday-2027.html"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>CERN PGDay 2027 — Geneva (Switzerland) — 12/02/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:6d473506aa20b816</id>
-    <title>GDG TECHMAS 2026 — Qarshi (Uzbekistan) — 15/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-qarshi-presents-gdg-techmas-2026-new-year-of-innovation/"/>
-    <published>2026-11-29T17:57:01Z</published>
-    <updated>2026-11-29T17:57:01Z</updated>
-    <summary>GDG TECHMAS 2026 — Qarshi (Uzbekistan) — 15/12/2026</summary>
+    <id>urn:developers-events:de405c8d1e9f6484</id>
+    <title>All Things AI 2027 — Raleigh, NC (USA) — 18/04/2027</title>
+    <link href="https://events.allthingsai.org/events/all-things-ai-2027"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>All Things AI 2027 — Raleigh, NC (USA) — 18/04/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:058fdeb9cbca6f2c</id>
-    <title>Advanced Computing User Day 2026 — Amsterdam (Netherlands) — 08/12/2026</title>
-    <link href="https://www.surf.nl/en/agenda/advanced-computing-user-day"/>
-    <published>2026-11-29T17:57:01Z</published>
-    <updated>2026-11-29T17:57:01Z</updated>
-    <summary>Advanced Computing User Day 2026 — Amsterdam (Netherlands) — 08/12/2026</summary>
+    <id>urn:developers-events:d8beb00640a4064a</id>
+    <title>GDG DevFest Toronto 2026 — Toronto (Canada) — 11/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>GDG DevFest Toronto 2026 — Toronto (Canada) — 11/12/2026</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:e7c5eb802eac93ec</id>
-    <title>Embedded Open Source Summit North America — Vancouver, BC (Canada) — 17/05/2027</title>
-    <link href="https://events.linuxfoundation.org/embedded-open-source-summit-north-america/"/>
-    <published>2026-11-27T23:30:26Z</published>
-    <updated>2026-11-27T23:30:26Z</updated>
-    <summary>Embedded Open Source Summit North America — Vancouver, BC (Canada) — 17/05/2027</summary>
+    <id>urn:developers-events:d47cd2d5eb74091e</id>
+    <title>AlpesCraft 2027 — Grenoble (France) — 03/06/2027</title>
+    <link href="https://www.alpescraft.fr/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>AlpesCraft 2027 — Grenoble (France) — 03/06/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:d871d108e1221b92</id>
-    <title>DevFest Denizli'26 — Denizli (Turkey) — 12/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-denizli-presents-devfest-denizli26/"/>
-    <published>2026-11-27T23:30:26Z</published>
-    <updated>2026-11-27T23:30:26Z</updated>
-    <summary>DevFest Denizli'26 — Denizli (Turkey) — 12/12/2026</summary>
+    <id>urn:developers-events:cfa0aa2be30ff084</id>
+    <title>Data Conference Switzerland 2027 — Zurich (Switzerland) — 21/05/2027</title>
+    <link href="https://data-conference.ch/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Data Conference Switzerland 2027 — Zurich (Switzerland) — 21/05/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:cc6d6503d204a28f</id>
-    <title>Agile Niort — Niort (France) — 25/03/2027</title>
-    <link href="https://agileniort.fr/"/>
-    <published>2026-11-27T23:30:26Z</published>
-    <updated>2026-11-27T23:30:26Z</updated>
-    <summary>Agile Niort — Niort (France) — 25/03/2027</summary>
+    <id>urn:developers-events:cdde21ba100921c9</id>
+    <title>DevFest Pennsylvania State University 2026 — State College, PA (USA) — 05/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-on-campus-pennsylvania-state-university-state-college-united-states-presents-devfest-pennsylvania-state-university-2026/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>DevFest Pennsylvania State University 2026 — State College, PA (USA) — 05/12/2026</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:186039ba67e2e135</id>
-    <title>NLUUG spring event 2026 — Delft (Netherlands) — 13/04/2027</title>
-    <link href="https://nluug.nl/evenementen/nluug/voorjaarsconferentie-2027/"/>
-    <published>2026-11-27T23:30:26Z</published>
-    <updated>2026-11-27T23:30:26Z</updated>
-    <summary>NLUUG spring event 2026 — Delft (Netherlands) — 13/04/2027</summary>
+    <id>urn:developers-events:c728b6546caef393</id>
+    <title>Tech Tactics in Education Spring 2027 — Online — 04/05/2027</title>
+    <link href="https://techtacticsineducation.com/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Tech Tactics in Education Spring 2027 — Online — 04/05/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:fe5c65890712bec8</id>
-    <title>Embedded Open Source Summit Europe — Glasgow (UK) — 20/09/2027</title>
-    <link href="https://events.linuxfoundation.org/embedded-open-source-summit-europe/"/>
-    <published>2026-11-26T03:37:59Z</published>
-    <updated>2026-11-26T03:37:59Z</updated>
-    <summary>Embedded Open Source Summit Europe — Glasgow (UK) — 20/09/2027</summary>
+    <id>urn:developers-events:c5cc7effb8519103</id>
+    <title>EuroSciPy 2027 — Leipzig (Germany) — 16/08/2027</title>
+    <link href="https://euroscipy.org/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>EuroSciPy 2027 — Leipzig (Germany) — 16/08/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:622bb877b660e955</id>
-    <title>GDG Maseru DevFest — Maseru (Lesotho) — 12/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-maseru-presents-gdg-maseru-devfest/"/>
-    <published>2026-11-26T03:37:59Z</published>
-    <updated>2026-11-26T03:37:59Z</updated>
-    <summary>GDG Maseru DevFest — Maseru (Lesotho) — 12/12/2026</summary>
+    <id>urn:developers-events:be11c36457faa68e</id>
+    <title>Postgres Conference 2027 — San Jose, CA (USA) — 21/04/2027</title>
+    <link href="https://postgresconf.org/conferences/2027"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Postgres Conference 2027 — San Jose, CA (USA) — 21/04/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:e36fd48f356ebd01</id>
-    <title>Open Source Summit Japan 2027 — Tokyo (Japan) — 06/12/2027</title>
-    <link href="https://events.linuxfoundation.org/open-source-summit-japan-2027/"/>
-    <published>2026-11-24T23:56:07Z</published>
-    <updated>2026-11-24T23:56:07Z</updated>
-    <summary>Open Source Summit Japan 2027 — Tokyo (Japan) — 06/12/2027</summary>
+    <id>urn:developers-events:bae0710e95865298</id>
+    <title>Voxxed Days Luxembourg 2027 — Luxembourg (Luxembourg) — 21/06/2027</title>
+    <link href="https://luxembourg.voxxeddays.com/en/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Voxxed Days Luxembourg 2027 — Luxembourg (Luxembourg) — 21/06/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:d267dac0d7bb51c2</id>
-    <title>Open Compliance Summit 2027 — Tokyo (Japan) — 09/12/2027</title>
-    <link href="https://events.linuxfoundation.org/open-compliance-summit-2027/"/>
-    <published>2026-11-24T23:56:07Z</published>
-    <updated>2026-11-24T23:56:07Z</updated>
-    <summary>Open Compliance Summit 2027 — Tokyo (Japan) — 09/12/2027</summary>
+    <id>urn:developers-events:addba7d09a043284</id>
+    <title>PyCon CI 2027 — Abidjan (Ivory Coast) — 22/01/2027</title>
+    <link href="https://pycon.ci/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>PyCon CI 2027 — Abidjan (Ivory Coast) — 22/01/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:3336f9b83294fce6</id>
-    <title>Umedev 2027 — Ume (Sweden) — 18/03/2027</title>
-    <link href="https://umedev.org"/>
-    <published>2026-11-24T23:56:07Z</published>
-    <updated>2026-11-24T23:56:07Z</updated>
-    <summary>Umedev 2027 — Ume (Sweden) — 18/03/2027</summary>
+    <id>urn:developers-events:a104b179b75c3437</id>
+    <title>PyCon CZ 2027 — Pilsen (Czechia) — 16/04/2027</title>
+    <link href="https://cz.pycon.org/2027/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>PyCon CZ 2027 — Pilsen (Czechia) — 16/04/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:0fa6b61f22a50417</id>
-    <title>TechReady 2027 — Nantes (France) — 10/06/2027</title>
-    <link href="https://techready.live/"/>
-    <published>2026-11-24T23:56:07Z</published>
-    <updated>2026-11-24T23:56:07Z</updated>
-    <summary>TechReady 2027 — Nantes (France) — 10/06/2027</summary>
+    <id>urn:developers-events:9c6ecbadf9a906d7</id>
+    <title>Nordic PGDay 2027 — Stockholm (Sweden) — 16/03/2027</title>
+    <link href="https://2027.nordicpgday.org/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Nordic PGDay 2027 — Stockholm (Sweden) — 16/03/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:8b47d28763f5d063</id>
-    <title>DevFest Kenitra 2026 — Kenitra (Morocco) — 12/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-kenitra-presents-devfest-kenitra-2026/"/>
-    <published>2026-11-24T02:16:45Z</published>
-    <updated>2026-11-24T02:16:45Z</updated>
-    <summary>DevFest Kenitra 2026 — Kenitra (Morocco) — 12/12/2026</summary>
+    <id>urn:developers-events:94fd16951fc1d9b5</id>
+    <title>SUGCON Europe 2027 — Alicante (Spain) — 15/04/2027</title>
+    <link href="https://europe.sugcon.events"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>SUGCON Europe 2027 — Alicante (Spain) — 15/04/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:677ab8181d7a1ea3</id>
-    <title>GDG DevFest Surat 2026 — Surat (India) — 20/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-surat-presents-gdg-devfest-surat-2026/"/>
-    <published>2026-11-24T02:16:45Z</published>
-    <updated>2026-11-24T02:16:45Z</updated>
-    <summary>GDG DevFest Surat 2026 — Surat (India) — 20/12/2026</summary>
+    <id>urn:developers-events:94ea5e73e5a9f1f8</id>
+    <title>Orlando Code Camp 2027 — Sanford, FL (USA) — 17/04/2027</title>
+    <link href="https://orlandocodecamp.com/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Orlando Code Camp 2027 — Sanford, FL (USA) — 17/04/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:6140752871f7f1d2</id>
-    <title>FOSSASIA PGDay 2027 — Bangkok (Thailand) — 09/03/2027</title>
-    <link href="https://eventyay.com/fossasia/pgday2027/"/>
-    <published>2026-11-24T02:16:45Z</published>
-    <updated>2026-11-24T02:16:45Z</updated>
-    <summary>FOSSASIA PGDay 2027 — Bangkok (Thailand) — 09/03/2027</summary>
+    <id>urn:developers-events:9417cfb320a00fff</id>
+    <title>DevFest Makassar 2026 — Makassar (Indonesia) — 19/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-makassar-presents-devfest-makassar-2026/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>DevFest Makassar 2026 — Makassar (Indonesia) — 19/12/2026</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:0fc08fb26ad0f138</id>
-    <title>FOSSASIA Summit 2027 — Bangkok (Thailand) — 08/03/2027</title>
-    <link href="https://eventyay.com/fossasia/summit2027/"/>
-    <published>2026-11-24T02:16:45Z</published>
-    <updated>2026-11-24T02:16:45Z</updated>
-    <summary>FOSSASIA Summit 2027 — Bangkok (Thailand) — 08/03/2027</summary>
+    <id>urn:developers-events:8b84cd1897eb0036</id>
+    <title>NDC London 2027 — London (UK) — 25/01/2027</title>
+    <link href="https://ndclondon.com"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>NDC London 2027 — London (UK) — 25/01/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:fcb1be10bf03e2eb</id>
-    <title>.NET Conf 2026 — Amravati (India) — 26/12/2026</title>
-    <link href="https://dnc.mscprpcem.tech"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>.NET Conf 2026 — Amravati (India) — 26/12/2026</summary>
+    <id>urn:developers-events:87c636723c3f291c</id>
+    <title>pgDay Paris 2027 — Paris (France) — 18/03/2027</title>
+    <link href="https://2027.pgday.paris/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>pgDay Paris 2027 — Paris (France) — 18/03/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:f9cdb66cc73daaea</id>
-    <title>Tech Lead Conference 2027 — Amsterdam (Netherlands) — 20/05/2027</title>
-    <link href="https://techleadconf.com/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>Tech Lead Conference 2027 — Amsterdam (Netherlands) — 20/05/2027</summary>
+    <id>urn:developers-events:8638c66188bebd4d</id>
+    <title>PyCon SK 2027 — Bratislava (Slovakia) — 12/03/2027</title>
+    <link href="https://pycon.sk/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>PyCon SK 2027 — Bratislava (Slovakia) — 12/03/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:f88d34c2fbb9a333</id>
-    <title>GDG Urgench DevFest 2026 — Urgench (Uzbekistan) — 12/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-urgench-presents-gdg-urgench-devfest-2026/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>GDG Urgench DevFest 2026 — Urgench (Uzbekistan) — 12/12/2026</summary>
+    <id>urn:developers-events:763619738dc45d17</id>
+    <title>DevFest Cuenca 2026 — Cuenca (Ecuador) — 19/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-cuenca-presents-devfest-cuenca-2026/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>DevFest Cuenca 2026 — Cuenca (Ecuador) — 19/12/2026</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:e6d31e3b3c5b38ad</id>
-    <title>DevFest Kigali 2026 Women in Tech — Kigali (Rwanda) — 12/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-kigali-presents-devfest-kigali-2026-women-in-tech-leadership-event/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>DevFest Kigali 2026 Women in Tech — Kigali (Rwanda) — 12/12/2026</summary>
+    <id>urn:developers-events:746b77e344fe7d9a</id>
+    <title>DevFest 2026 with GDG 3City — Gdańsk (Poland) — 09/12/2026</title>
+    <link href="https://app.advocu.com/events/6ad7c38e0caef04a0889573a"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>DevFest 2026 with GDG 3City — Gdańsk (Poland) — 09/12/2026</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:d0829736c98bdf45</id>
-    <title>GeeCON — Krakow (Poland) — 13/05/2027</title>
-    <link href="https://2027.geecon.org/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>GeeCON — Krakow (Poland) — 13/05/2027</summary>
+    <id>urn:developers-events:737d6e2b36f000f7</id>
+    <title>OSOD 2027 - Open Source Observability Day — Ghent (Belgium) — 03/02/2027</title>
+    <link href="https://osoday.com"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>OSOD 2027 - Open Source Observability Day — Ghent (Belgium) — 03/02/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:a7998d491d04625b</id>
-    <title>DevFest Politechnika Warszawska — Warszawa (Poland) — 05/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-on-campus-politechnika-warszawska-warsaw-poland-presents-devfest-politechnika-warszawska-gdg-days-2026/"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>DevFest Politechnika Warszawska — Warszawa (Poland) — 05/12/2026</summary>
+    <id>urn:developers-events:71daab5e86ef42c3</id>
+    <title>SREday Katowice 2027 Q2 — Katowice (Poland) — 09/06/2027</title>
+    <link href="https://sreday.com/2027-katowice-q2/"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>SREday Katowice 2027 Q2 — Katowice (Poland) — 09/06/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:7844dc47ef74dbb2</id>
-    <title>Devopsdays bogota — Bogotá (Colombia) — 22/10/2027</title>
-    <link href="https://devopsdays.org/events/2027-bogota"/>
-    <published>2026-11-22T19:47:42Z</published>
-    <updated>2026-11-22T19:47:42Z</updated>
-    <summary>Devopsdays bogota — Bogotá (Colombia) — 22/10/2027</summary>
+    <id>urn:developers-events:6e4ee214d5b489a9</id>
+    <title>Devopsdays Vitoria — Vitória, ES (Brazil) — 23/01/2027</title>
+    <link href="https://devopsdays.org/events/2027-vitoria"/>
+    <published>2026-12-03T02:33:44Z</published>
+    <updated>2026-12-03T02:33:44Z</updated>
+    <summary>Devopsdays Vitoria — Vitória, ES (Brazil) — 23/01/2027</summary>
   </entry>
 </feed>

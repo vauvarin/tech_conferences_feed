@@ -820,6 +820,13 @@
    "title": "CzechDreamin 2026",
    "url": "https://czechdreamin.com"
   },
+  "09a3773034bfd24b": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Portorož (Slovenia)",
+   "start": "2027-05-24",
+   "title": "MakeIT AI 2027",
+   "url": "https://makeit.si/"
+  },
   "09c37c492de95b60": {
    "first_seen": "baseline",
    "place": "Vitoria (Spain)",
@@ -1120,6 +1127,13 @@
    "start": "2026-11-09",
    "title": "Unhacked 360 Germany: FutureSec Summit",
    "url": "https://momentera.org/conference/unhacked-360-germany-futuresec-world-summit"
+  },
+  "0cdb48543b8da09d": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Lyon (France)",
+   "start": "2027-04-22",
+   "title": "MiXiT 2027",
+   "url": "https://mixitconf.org"
   },
   "0cec90ca96063b90": {
    "first_seen": "baseline",
@@ -1695,6 +1709,13 @@
    "title": "BiznagaFest 2026",
    "url": "https://gdg.community.dev/events/details/google-gdg-malaga-presents-biznagafest-2026/"
   },
+  "13c571875ab27d2e": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Online",
+   "start": "2027-02-23",
+   "title": "axe-con 2027",
+   "url": "https://www.deque.com/axe-con/"
+  },
   "13da7050aa6f3680": {
    "first_seen": "baseline",
    "place": "Prospera (Honduras)",
@@ -1989,6 +2010,13 @@
    "title": "Big Mountain Data and Dev Conference_2026",
    "url": "http://www.utahgeekevents.com"
   },
+  "180a84695c402f9b": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Riga (Latvia)",
+   "start": "2027-02-06",
+   "title": "DevFest Rīga 2027",
+   "url": "https://gdg.community.dev/events/details/google-gdg-riga-presents-devfest-riga-2027/"
+  },
   "18389e4e2a214869": {
    "first_seen": "baseline",
    "place": "Göteborg (Sweden)",
@@ -2065,6 +2093,13 @@
    "start": "2026-06-26",
    "title": "BSides Porto - 2026 - 2nd",
    "url": "https://bsidesporto.org"
+  },
+  "18d08deef03068a7": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Montreal (Canada)",
+   "start": "2027-05-11",
+   "title": "PGConf.dev 2027",
+   "url": "https://2027.pgconf.dev/"
   },
   "19150b78751ad0aa": {
    "first_seen": "baseline",
@@ -2388,6 +2423,13 @@
    "title": "Triangle InfoSeCon 2026",
    "url": "https://www.triangleinfosecon.com"
   },
+  "1df55d92bc6a286d": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Sankt Augustin (Germany)",
+   "start": "2027-09-04",
+   "title": "FrOSCon 2027",
+   "url": "https://froscon.org/"
+  },
   "1e4fb60c54bcfd7a": {
    "first_seen": "baseline",
    "place": "London (UK)",
@@ -2472,6 +2514,13 @@
    "title": "Open Conf 2026 - SPEECHES and WORKSHOPS",
    "url": "https://open-conf.gr/"
   },
+  "1f48cf86331b5006": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Seattle, WA (USA)",
+   "start": "2027-04-12",
+   "title": "SREcon27 Americas",
+   "url": "https://www.usenix.org/conference/srecon27americas"
+  },
   "1f5c466acc19a68f": {
    "first_seen": "baseline",
    "place": "Online",
@@ -2520,6 +2569,13 @@
    "start": "2026-04-15",
    "title": "Free Software Legal and Licensing Workshop 2026",
    "url": "https://pretalx.com/llw2026/cfp"
+  },
+  "1fcca45bdb8f6e9e": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Luanda (Angola)",
+   "start": "2027-05-20",
+   "title": "PyCon Angola 2027",
+   "url": "https://ao.pycon.org/"
   },
   "1fd637a0e1090606": {
    "first_seen": "baseline",
@@ -2646,6 +2702,13 @@
    "start": "2026-08-29",
    "title": "Data Saturday Oslo  2026",
    "url": "https://datasaturday.no"
+  },
+  "21bb3f907d058742": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Bengaluru (India)",
+   "start": "2027-03-02",
+   "title": "PGConf India 2027",
+   "url": "https://pgconf.in/"
   },
   "21c5db91c9b50bf2": {
    "first_seen": "baseline",
@@ -3564,6 +3627,13 @@
    "title": "DefCon Training",
    "url": "https://training.defcon.org/pages/2026-las-vegas-call-for-trainers"
   },
+  "2c019bbffd68d50b": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Barcelona (Spain)",
+   "start": "2027-03-15",
+   "title": "KubeAuto Day Barcelona",
+   "url": "https://kubeauto.day/barcelona"
+  },
   "2c1ebef518785614": {
    "first_seen": "baseline",
    "place": "London (UK)",
@@ -4117,6 +4187,13 @@
    "title": "FOSSASIA PGDay 2026",
    "url": "https://summit.fossasia.org/pgday"
   },
+  "31e9da60c1d5f337": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Valencia (Spain)",
+   "start": "2027-02-19",
+   "title": "Power Platform Bootcamp Valencia 2027",
+   "url": "https://www.powerplatformbootcamp.com/2027/location-detail/?id=73d3eaec-5bc1-f111-aad2-000d3ae9a84f&city=Valencia"
+  },
   "31fd5a01766525ae": {
    "first_seen": "baseline",
    "place": "Online",
@@ -4627,6 +4704,13 @@
    "start": "2026-06-04",
    "title": "CollabDays Madrid 2026",
    "url": "https://www.collabdays.org/2026-madrid/"
+  },
+  "37b1c7eb3888e9bc": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Birmingham (UK)",
+   "start": "2027-01-30",
+   "title": "DevFest Birmingham 2027",
+   "url": "https://app.advocu.com/events/6adb23252cc193a61d3372f3"
   },
   "37b3e937a1694777": {
    "first_seen": "baseline",
@@ -5299,6 +5383,13 @@
    "start": "2026-05-29",
    "title": "Build with AI - ESPE",
    "url": "https://gdg.community.dev/events/details/google-gdg-quito-presents-build-with-ai-espe/"
+  },
+  "41720d212121c2dd": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Tokyo (Japan)",
+   "start": "2027-02-13",
+   "title": "GopherCon Japan 2027",
+   "url": "https://gophercon.jp/2027/"
   },
   "417ae9007b4989c0": {
    "first_seen": "baseline",
@@ -7001,6 +7092,13 @@
    "title": "PlatforMa 2026",
    "url": "https://www.platfor-ma.com/"
   },
+  "5639aed39f5ba51f": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Santiago (Chile)",
+   "start": "2027-04-15",
+   "title": "Nerdearla Chile 2027",
+   "url": "https://nerdearla.com/chile/"
+  },
   "564a43b228f953d3": {
    "first_seen": "baseline",
    "place": "Vienna (Austria)",
@@ -7441,6 +7539,13 @@
    "start": "2027-03-17",
    "title": "Enterprise Private AI UAE",
    "url": "https://airswipe-global.com"
+  },
+  "5a93536e9524adfb": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "São Paulo (Brazil)",
+   "start": "2027-03-03",
+   "title": "KubeAuto Day São Paulo",
+   "url": "https://kubeauto.day/sao-paulo-2027"
   },
   "5a9c56fe4b76d692": {
    "first_seen": "baseline",
@@ -8310,6 +8415,13 @@
    "title": "Extremadura Digital Day 2026",
    "url": "https://extremaduradigitalday.com"
   },
+  "66a9482d8487878e": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Boston, MA (USA)",
+   "start": "2027-04-10",
+   "title": "PGDay Boston 2027",
+   "url": "https://2027.pgdayboston.org/"
+  },
   "66c33d790c562adf": {
    "first_seen": "baseline",
    "place": "Amsterdam (Netherlands)",
@@ -8758,6 +8870,13 @@
    "title": "Devoxx Belgium",
    "url": "https://devoxx.be/"
   },
+  "6c8c3434658b9424": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Eisenstadt (Austria)",
+   "start": "2027-04-11",
+   "title": "PyCon Austria 2027",
+   "url": "https://2027.pycon.at/"
+  },
   "6cbd84ea2049e301": {
    "first_seen": "baseline",
    "place": "Amsterdam (Netherlands)",
@@ -8883,6 +9002,13 @@
    "start": "2026-06-30",
    "title": "Automotive Oopen Source Summit 2026",
    "url": "https://www.automotive-oss.org/event/2026/summary"
+  },
+  "6e4ee214d5b489a9": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Vitória, ES (Brazil)",
+   "start": "2027-01-23",
+   "title": "Devopsdays Vitoria",
+   "url": "https://devopsdays.org/events/2027-vitoria"
   },
   "6ea14f42f392bbd7": {
    "first_seen": "baseline",
@@ -9115,6 +9241,13 @@
    "title": "CityJS Conference Athens",
    "url": "https://athens.cityjsconf.org"
   },
+  "71daab5e86ef42c3": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Katowice (Poland)",
+   "start": "2027-06-09",
+   "title": "SREday Katowice 2027 Q2",
+   "url": "https://sreday.com/2027-katowice-q2/"
+  },
   "71e8bef91a0fe310": {
    "first_seen": "baseline",
    "place": "Berlin (Germany)",
@@ -9227,6 +9360,13 @@
    "title": "Overture Member Summit",
    "url": "https://events.linuxfoundation.org/overture-member-summit/"
   },
+  "737d6e2b36f000f7": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Ghent (Belgium)",
+   "start": "2027-02-03",
+   "title": "OSOD 2027 - Open Source Observability Day",
+   "url": "https://osoday.com"
+  },
   "7393d0115b2349bc": {
    "first_seen": "2026-11-15T16:25:21Z",
    "place": "Mexico City (Mexico)",
@@ -9289,6 +9429,13 @@
    "start": "2026-09-07",
    "title": "iOSDevUK",
    "url": "https://www.iosdevuk.com"
+  },
+  "746b77e344fe7d9a": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Gdańsk (Poland)",
+   "start": "2026-12-09",
+   "title": "DevFest 2026 with GDG 3City",
+   "url": "https://app.advocu.com/events/6ad7c38e0caef04a0889573a"
   },
   "746caaca8d71b069": {
    "first_seen": "baseline",
@@ -9443,6 +9590,13 @@
    "start": "2026-07-22",
    "title": "Nebraska.Code() 2026",
    "url": "https://whova.com/web/DH7YrgaYmGpojoxWklzPs06mXsIUgcdAQDibzg9Dw4M%253D/"
+  },
+  "763619738dc45d17": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Cuenca (Ecuador)",
+   "start": "2026-12-19",
+   "title": "DevFest Cuenca 2026",
+   "url": "https://gdg.community.dev/events/details/google-gdg-cuenca-presents-devfest-cuenca-2026/"
   },
   "76494cbd7566e694": {
    "first_seen": "baseline",
@@ -10648,6 +10802,13 @@
    "title": "Swiss Python Summit 2026",
    "url": "https://pretalx.com/swiss-python-summit-2026/"
   },
+  "8638c66188bebd4d": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Bratislava (Slovakia)",
+   "start": "2027-03-12",
+   "title": "PyCon SK 2027",
+   "url": "https://pycon.sk/"
+  },
   "86423a6e63fe05bb": {
    "first_seen": "baseline",
    "place": "Soweto (South Africa)",
@@ -10766,6 +10927,13 @@
    "start": "2026-10-19",
    "title": "DevOpsDays Boston 2026",
    "url": "https://devopsdays.org/events/2026-boston"
+  },
+  "87c636723c3f291c": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Paris (France)",
+   "start": "2027-03-18",
+   "title": "pgDay Paris 2027",
+   "url": "https://2027.pgday.paris/"
   },
   "87d5d9f9cf6b5302": {
    "first_seen": "baseline",
@@ -10990,6 +11158,13 @@
    "start": "2026-10-20",
    "title": "Hack.lu 2026",
    "url": "http://hack.lu/"
+  },
+  "8b84cd1897eb0036": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "London (UK)",
+   "start": "2027-01-25",
+   "title": "NDC London 2027",
+   "url": "https://ndclondon.com"
   },
   "8b91d082a3574128": {
    "first_seen": "baseline",
@@ -11572,6 +11747,13 @@
    "title": "ObservabilityCON on the Road",
    "url": "https://grafana.com/events/observabilitycon-on-the-road/2026/paris/"
   },
+  "9417cfb320a00fff": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Makassar (Indonesia)",
+   "start": "2026-12-19",
+   "title": "DevFest Makassar 2026",
+   "url": "https://gdg.community.dev/events/details/google-gdg-makassar-presents-devfest-makassar-2026/"
+  },
   "9444284b24827215": {
    "first_seen": "baseline",
    "place": "Online",
@@ -11641,6 +11823,20 @@
    "start": "2026-06-16",
    "title": "Open Source Summit India",
    "url": "https://events.linuxfoundation.org/open-source-summit-india/"
+  },
+  "94ea5e73e5a9f1f8": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Sanford, FL (USA)",
+   "start": "2027-04-17",
+   "title": "Orlando Code Camp 2027",
+   "url": "https://orlandocodecamp.com/"
+  },
+  "94fd16951fc1d9b5": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Alicante (Spain)",
+   "start": "2027-04-15",
+   "title": "SUGCON Europe 2027",
+   "url": "https://europe.sugcon.events"
   },
   "951155a4e15eb517": {
    "first_seen": "baseline",
@@ -12293,6 +12489,13 @@
    "title": "Postgres Conference: 2026",
    "url": "https://postgresconf.org/conferences/postgresconf_2026"
   },
+  "9c6ecbadf9a906d7": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Stockholm (Sweden)",
+   "start": "2027-03-16",
+   "title": "Nordic PGDay 2027",
+   "url": "https://2027.nordicpgday.org/"
+  },
   "9c7bf8816e0d8cef": {
    "first_seen": "baseline",
    "place": "Online",
@@ -12698,6 +12901,13 @@
    "start": "2026-09-18",
    "title": "UtahJS Conf 2026",
    "url": "https://www.utahjs.com/conference"
+  },
+  "a104b179b75c3437": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Pilsen (Czechia)",
+   "start": "2027-04-16",
+   "title": "PyCon CZ 2027",
+   "url": "https://cz.pycon.org/2027/"
   },
   "a1184459fe029b4d": {
    "first_seen": "2026-11-07T17:45:58Z",
@@ -13608,6 +13818,13 @@
    "start": "2026-05-13",
    "title": "UPSCALE CONF 2026",
    "url": "https://www.upscaleconf.com"
+  },
+  "addba7d09a043284": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Abidjan (Ivory Coast)",
+   "start": "2027-01-22",
+   "title": "PyCon CI 2027",
+   "url": "https://pycon.ci/"
   },
   "ae191734a4c92cce": {
    "first_seen": "baseline",
@@ -14575,6 +14792,13 @@
    "title": "Red Hat Summit",
    "url": "https://www.redhat.com/en/summit"
   },
+  "bae0710e95865298": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Luxembourg (Luxembourg)",
+   "start": "2027-06-21",
+   "title": "Voxxed Days Luxembourg 2027",
+   "url": "https://luxembourg.voxxeddays.com/en/"
+  },
   "bb0b3b5151adbf22": {
    "first_seen": "baseline",
    "place": "Berlin (Germany)",
@@ -14791,6 +15015,13 @@
    "start": "2026-02-20",
    "title": "Global Power Platform Bootcamp 2026- Manila Philippines",
    "url": "https://www.powerplatformbootcamp.com/2025/location-detail/?id=9c3b8efd-14a0-ef11-95f5-6045bd5f73bf&city=Manila"
+  },
+  "be11c36457faa68e": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "San Jose, CA (USA)",
+   "start": "2027-04-21",
+   "title": "Postgres Conference 2027",
+   "url": "https://postgresconf.org/conferences/2027"
   },
   "be7696dc24b0afef": {
    "first_seen": "baseline",
@@ -15338,6 +15569,13 @@
    "title": "CityJS 2027",
    "url": "https://london.cityjsconf.org"
   },
+  "c5cc7effb8519103": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Leipzig (Germany)",
+   "start": "2027-08-16",
+   "title": "EuroSciPy 2027",
+   "url": "https://euroscipy.org/"
+  },
   "c5e17a6fdd397094": {
    "first_seen": "baseline",
    "place": "London (UK)",
@@ -15421,6 +15659,13 @@
    "start": "2026-05-18",
    "title": "OWASP AppSec Israel 2026 Tel-Aviv",
    "url": "https://appsecil.org/"
+  },
+  "c728b6546caef393": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Online",
+   "start": "2027-05-04",
+   "title": "Tech Tactics in Education Spring 2027",
+   "url": "https://techtacticsineducation.com/"
   },
   "c735090b1fe31410": {
    "first_seen": "baseline",
@@ -15919,6 +16164,13 @@
    "title": "FluxCon",
    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/fluxcon/"
   },
+  "cdde21ba100921c9": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "State College, PA (USA)",
+   "start": "2026-12-05",
+   "title": "DevFest Pennsylvania State University 2026",
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-pennsylvania-state-university-state-college-united-states-presents-devfest-pennsylvania-state-university-2026/"
+  },
   "cde892899d3682ed": {
    "first_seen": "baseline",
    "place": "Austin, TX (USA)",
@@ -16051,6 +16303,13 @@
    "start": "2027-05-18",
    "title": "Experts Live UK 2027",
    "url": "https://expertslive.co.uk"
+  },
+  "cfa0aa2be30ff084": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Zurich (Switzerland)",
+   "start": "2027-05-21",
+   "title": "Data Conference Switzerland 2027",
+   "url": "https://data-conference.ch/"
   },
   "cfd9463cc66e5156": {
    "first_seen": "baseline",
@@ -16423,6 +16682,13 @@
    "title": "Rome .NET Conference 2026",
    "url": "https://www.dotnetconf.it"
   },
+  "d47cd2d5eb74091e": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Grenoble (France)",
+   "start": "2027-06-03",
+   "title": "AlpesCraft 2027",
+   "url": "https://www.alpescraft.fr/"
+  },
   "d49661c9c3d79561": {
    "first_seen": "baseline",
    "place": "Prague (Czechia)",
@@ -16730,6 +16996,13 @@
    "start": "2026-04-25",
    "title": "Microsoft Cloud Engineering Summit - London 2026",
    "url": "https://www.powercommunity.com/"
+  },
+  "d8beb00640a4064a": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Toronto (Canada)",
+   "start": "2026-12-11",
+   "title": "GDG DevFest Toronto 2026",
+   "url": "https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/"
   },
   "d8fcd25fefdefdd4": {
    "first_seen": "baseline",
@@ -17228,6 +17501,13 @@
    "title": "Discovery Day 2026 Sofia",
    "url": "https://www.eventbrite.com/e/discovery-day-2025-tickets-1234667948069"
   },
+  "de405c8d1e9f6484": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Raleigh, NC (USA)",
+   "start": "2027-04-18",
+   "title": "All Things AI 2027",
+   "url": "https://events.allthingsai.org/events/all-things-ai-2027"
+  },
   "de4b05058d0c5b03": {
    "first_seen": "baseline",
    "place": "Köln (Germany)",
@@ -17444,6 +17724,13 @@
    "start": "2026-10-12",
    "title": "AIE NYC 2026",
    "url": "https://ai.engineer/nyc"
+  },
+  "e0b48a6df0e6e2f1": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Geneva (Switzerland)",
+   "start": "2027-02-12",
+   "title": "CERN PGDay 2027",
+   "url": "https://www.swisspug.org/cern-pgday-2027.html"
   },
   "e0bb96753e48b178": {
    "first_seen": "baseline",
@@ -17935,6 +18222,13 @@
    "title": "Devopsdays Belo Horizonte",
    "url": "https://devopsdays.org/events/2026-belo-horizonte"
   },
+  "e6abf5d74dc4496d": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Machala (Ecuador)",
+   "start": "2026-12-11",
+   "title": "DevFest Machala 2026",
+   "url": "https://gdg.community.dev/events/details/google-gdg-machala-presents-devfest-machala-2026/"
+  },
   "e6b27289a8edd656": {
    "first_seen": "baseline",
    "place": "Cape Town (South Africa)",
@@ -17997,6 +18291,13 @@
    "start": "2026-06-29",
    "title": "Cloud Native Summit 2026",
    "url": "https://cloudnativesummit.de/"
+  },
+  "e77882d1de42c246": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Sydney (Australia)",
+   "start": "2027-11-10",
+   "title": "GopherConAU 2027",
+   "url": "https://gophercon.com.au/"
   },
   "e7854ab885c4c732": {
    "first_seen": "baseline",
@@ -18593,6 +18894,13 @@
    "title": "CiliumCon",
    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/ciliumcon/"
   },
+  "ed3aa82c1b58a542": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Online",
+   "start": "2027-03-30",
+   "title": "POSETTE: An Event for Postgres 2027",
+   "url": "https://posetteconf.com/2027/"
+  },
   "ed5634038328e70a": {
    "first_seen": "baseline",
    "place": "Barcelona (Spain)",
@@ -19075,6 +19383,13 @@
    "start": "2026-01-26",
    "title": "NDC London",
    "url": "https://ndclondon.com"
+  },
+  "f34090bf21c839cc": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Brussels (Belgium)",
+   "start": "2027-01-28",
+   "title": "FOSDEM PGDay 2027",
+   "url": "https://2027.fosdempgday.org/"
   },
   "f341de60c972e56a": {
    "first_seen": "baseline",
@@ -19650,6 +19965,13 @@
    "title": "gRPConf India",
    "url": "https://events.linuxfoundation.org/grpconf-india/"
   },
+  "fa60575656017c0d": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Valencia (Spain)",
+   "start": "2027-03-06",
+   "title": "Global AI Bootcamp 2027 Valencia",
+   "url": "https://globalai.community/e/4gqz0wm2"
+  },
   "faad846019a02c8b": {
    "first_seen": "baseline",
    "place": "Online",
@@ -19887,6 +20209,13 @@
    "start": "2026-05-25",
    "title": "CONFidence",
    "url": "https://confidence-conference.org"
+  },
+  "fd4db1ed2399a337": {
+   "first_seen": "2026-12-03T02:33:44Z",
+   "place": "Essen (Germany)",
+   "start": "2027-04-13",
+   "title": "PGConf.DE 2027",
+   "url": "https://2027.pgconf.de/"
   },
   "fd743827c95a5de6": {
    "first_seen": "baseline",

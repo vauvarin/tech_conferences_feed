@@ -50,6 +50,13 @@
    "title": "KCD Argentina",
    "url": "https://ocgroups.dev/cncf/group/6vnv695"
   },
+  "00bd75e15a2e3d7f": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Marseille (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Marseille",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "00c9d7f7a4b6b9f1": {
    "first_seen": "baseline",
    "place": "Dubai (United Arab Emirates)",
@@ -105,6 +112,13 @@
    "start": "2026-11-20",
    "title": "DevFest Lokoja 2026",
    "url": "http://devfest.gdglokoja.com/"
+  },
+  "012bd2aab3a965eb": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Aosta (Italy)",
+   "start": "2027-02-07",
+   "title": "Wintertech '27",
+   "url": "https://wintertech.it"
   },
   "013087f29e0e8890": {
    "first_seen": "2026-11-26T03:37:59Z",
@@ -2332,6 +2346,13 @@
    "title": "IEEE AIxVR 2026",
    "url": "https://aivr.science.uu.nl/2026/aixvr2026_dates.html"
   },
+  "1bb3075756b96e48": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "San Francisco (USA)",
+   "start": "2027-02-08",
+   "title": "x402 {payload} North America",
+   "url": "https://events.linuxfoundation.org/x402-payload-north-america/"
+  },
   "1bbecd9f17014aed": {
    "first_seen": "baseline",
    "place": "San Francisco, CA (USA)",
@@ -3046,6 +3067,13 @@
    "title": "NET Conference 2026",
    "url": "https://www.dotnetconference.it"
   },
+  "2628f853c29ce320": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Lille (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Lille",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "263e1dc55ea86a08": {
    "first_seen": "baseline",
    "place": "Barcelona (Spain)",
@@ -3423,6 +3451,13 @@
    "start": "2026-10-26",
    "title": "The ACS/IEEE 23rd International Conference on Computer Systems and Applications",
    "url": "https://aiccsa.net/AICCSA2026"
+  },
+  "299b25bd7f7649c5": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Nantes (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Nantes",
+   "url": "https://conference-hall.io/epitech-summit-2027"
   },
   "299da6c3625c2cbb": {
    "first_seen": "baseline",
@@ -4187,6 +4222,13 @@
    "title": "FOSSASIA PGDay 2026",
    "url": "https://summit.fossasia.org/pgday"
   },
+  "31ba0bffc856282d": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Saint-André (La Réunion)",
+   "start": "2027-02-03",
+   "title": "Epitech Summit 2027 - La Réunion",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "31e9da60c1d5f337": {
    "first_seen": "2026-12-03T02:33:44Z",
    "place": "Valencia (Spain)",
@@ -4859,6 +4901,13 @@
    "title": "The  Brasov Forum",
    "url": "https://www.brasovforum.com"
   },
+  "39ae1e87cd34d37f": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "San Francisco, CA (USA)",
+   "start": "2027-03-08",
+   "title": "AWS Women's Community Summit",
+   "url": "https://awsbayarea.com/community-day/2027-womens-summit/"
+  },
   "39d96ccb5d24d508": {
    "first_seen": "baseline",
    "place": "Malaga (Spain)",
@@ -5145,6 +5194,13 @@
    "start": "2026-04-18",
    "title": "Global Azure Angola 2026",
    "url": "https://www.globalazure.ao/"
+  },
+  "3e86760d4f5820f0": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Miami, FL (USA)",
+   "start": "2027-02-22",
+   "title": "AI Software Factory Summit",
+   "url": "https://moderne.ai/ai-software-factory/"
   },
   "3ecd0151bb11908b": {
    "first_seen": "2026-11-07T17:45:58Z",
@@ -5909,6 +5965,13 @@
    "title": "TEDxOslo2026",
    "url": "https://tedxoslo.com"
   },
+  "475b718bb26223a8": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Lyon (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Lyon",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "4778f49453812245": {
    "first_seen": "baseline",
    "place": "Munich (Germany)",
@@ -6433,6 +6496,13 @@
    "start": "2026-12-09",
    "title": "AI Infra Summit 6",
    "url": "https://aiinfra.live/"
+  },
+  "4e7c315c7efd64b7": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Montpellier (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Montpellier",
+   "url": "https://conference-hall.io/epitech-summit-2027"
   },
   "4e830efd37295c46": {
    "first_seen": "baseline",
@@ -7568,6 +7638,13 @@
    "title": "Dutch Cloud Native Day",
    "url": "https://www.dutchcloudnativeday.nl"
   },
+  "5af6ddda51887569": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Nancy (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Nancy",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "5b02a692ffb79569": {
    "first_seen": "baseline",
    "place": "Online",
@@ -7952,6 +8029,13 @@
    "start": "2026-11-18",
    "title": "ASF Community Over Code / ChurConf",
    "url": "https://au.churconf.com"
+  },
+  "605750f4114f49d8": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Paris (France)",
+   "start": "2027-02-04",
+   "title": "Epitech Summit 2027 - Paris",
+   "url": "https://conference-hall.io/epitech-summit-2027"
   },
   "60891fb5d9385674": {
    "first_seen": "baseline",
@@ -12692,6 +12776,13 @@
    "title": "Apidays Australia",
    "url": "https://www.apidays.global/australia"
   },
+  "9e8c47f0b422088e": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Mulhouse (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Mulhouse",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "9e915e8ca5fb4a02": {
    "first_seen": "baseline",
    "place": "Frankfurt (Germany)",
@@ -12866,6 +12957,13 @@
    "start": "2026-09-07",
    "title": "SmashingConf Freiburg",
    "url": "https://smashingconf.com/freiburg-2026"
+  },
+  "a08312a14f4ea66f": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Portland, OR (USA)",
+   "start": "2027-09-07",
+   "title": "Devopsdays Portland",
+   "url": "https://devopsdays.org/events/2027-portland-or"
   },
   "a0c46e295795e067": {
    "first_seen": "baseline",
@@ -13826,6 +13924,13 @@
    "title": "PyCon CI 2027",
    "url": "https://pycon.ci/"
   },
+  "adebb3fe5833bb9b": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Tokyo (Japan)",
+   "start": "2027-12-06",
+   "title": "Embedded Open Source Summit Japan",
+   "url": "https://events.linuxfoundation.org/embedded-open-source-summit-japan/"
+  },
   "ae191734a4c92cce": {
    "first_seen": "baseline",
    "place": "Paris (France)",
@@ -13839,6 +13944,13 @@
    "start": "2026-07-10",
    "title": "BSidesPGH 2026",
    "url": "https://bsidespgh.com"
+  },
+  "ae93fb8f9ca22bf1": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Edirne Merkez (Turkey)",
+   "start": "2026-12-12",
+   "title": "DevFest Edirne",
+   "url": "https://gdg.community.dev/events/details/google-gdg-edirne-presents-devfest-edirne/"
   },
   "ae9f5ed9fb62e35b": {
    "first_seen": "baseline",
@@ -14617,6 +14729,13 @@
    "title": "CyberConVA 2026",
    "url": "https://rvatech.com/rvatech-events/cyberconva-2026/"
   },
+  "b8714d2a034e2d24": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Montpellier (France)",
+   "start": "2027-07-01",
+   "title": "Sunny Tech 2027",
+   "url": "https://sunny-tech.io/"
+  },
   "b87de4a67dd04a47": {
    "first_seen": "baseline",
    "place": "Bengaluru (India)",
@@ -15029,6 +15148,13 @@
    "start": "2026-11-15",
    "title": "DevFest Catania 2026",
    "url": "https://gdg.community.dev/events/details/google-gdg-catania-presents-devfest-catania-2026/"
+  },
+  "be8b22a65a4d0f50": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Moulins (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Moulins",
+   "url": "https://conference-hall.io/epitech-summit-2027"
   },
   "be9d3d377e784191": {
    "first_seen": "baseline",
@@ -15520,6 +15646,13 @@
    "title": "Tech passion day 2026",
    "url": "https://techpassionday.com/"
   },
+  "c46fdfb459c8b49c": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Bordeaux (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Bordeaux",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "c4933ee9e0c81c84": {
    "first_seen": "baseline",
    "place": "Niort (France)",
@@ -15582,6 +15715,13 @@
    "start": "2026-10-13",
    "title": "Fast Flow Conf UK 2026",
    "url": "https://www.fastflowconf.com/"
+  },
+  "c5f38e6c2b9046a5": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Strasbourg (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Strasbourg",
+   "url": "https://conference-hall.io/epitech-summit-2027"
   },
   "c61415e476bf7aa5": {
    "first_seen": "baseline",
@@ -16086,6 +16226,13 @@
    "start": "2026-06-22",
    "title": "PlatformCON Virtual",
    "url": "https://platformcon.com/program"
+  },
+  "cd28e710ae34f94a": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Nice (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Nice",
+   "url": "https://conference-hall.io/epitech-summit-2027"
   },
   "cd3cc9337a38d7c3": {
    "first_seen": "baseline",
@@ -17403,6 +17550,13 @@
    "title": "Europe's Leading Cyber Security Event | Infosecurity Europe",
    "url": "https://www.infosecurityeurope.com"
   },
+  "dd0228f46f481163": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Göteborg (Sweden)",
+   "start": "2027-04-06",
+   "title": "ISPE Nordic Quality Summit 2027",
+   "url": "https://ispe.org/conferences/ispe-nordic-affiliate-quality-summit-and-workshop-2027"
+  },
   "dd28d2f7be305f41": {
    "first_seen": "baseline",
    "place": "Bayraklı (Turkey)",
@@ -18390,6 +18544,13 @@
    "title": "Women in Tech Conference 2027",
    "url": "https://womenintechmalaga.com/"
   },
+  "e88bc0ad92967026": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Toulouse (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Toulouse",
+   "url": "https://conference-hall.io/epitech-summit-2027"
+  },
   "e892077107804197": {
    "first_seen": "baseline",
    "place": "Dallas, TX (USA)",
@@ -18641,6 +18802,13 @@
    "start": "2026-04-25",
    "title": "Flisol UTP 2026",
    "url": "https://flisolutp.tech"
+  },
+  "ea9f8cced61259b6": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Rennes (France)",
+   "start": "2027-02-02",
+   "title": "Epitech Summit 2027 - Rennes",
+   "url": "https://conference-hall.io/epitech-summit-2027"
   },
   "eac190030f4d3f81": {
    "first_seen": "baseline",
@@ -20377,6 +20545,13 @@
    "start": "2027-01-25",
    "title": "FUN OCaml",
    "url": "https://fun-ocaml.com"
+  },
+  "fed885c93a5fae5d": {
+   "first_seen": "2026-12-04T04:29:37Z",
+   "place": "Malaga (Spain)",
+   "start": "2027-05-05",
+   "title": "PIVOTcon 2027",
+   "url": "https://pivotcon.org/"
   },
   "fee35ca74bbc9929": {
    "first_seen": "baseline",

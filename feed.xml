@@ -2,11 +2,219 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-04T04:29:37Z</updated>
+  <updated>2026-12-05T18:07:37Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:fa5af3c5933b0919</id>
+    <title>Les Rencontres du PMI 2027 — Paris (France) — 17/05/2027</title>
+    <link href="https://lesrencontresdupmi.com/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Les Rencontres du PMI 2027 — Paris (France) — 17/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:e3f66963d4a1df70</id>
+    <title>Databricks Skåne Meetup 2027 — Malmo (Sweden) — 25/02/2027</title>
+    <link href="https://usergroups.databricks.com/skane-databricks-user-group/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Databricks Skåne Meetup 2027 — Malmo (Sweden) — 25/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:e0bf76925128fb77</id>
+    <title>BSides Porto 2027 — Porto (Portugal) — 06/05/2027</title>
+    <link href="https://bsidesporto.org"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>BSides Porto 2027 — Porto (Portugal) — 06/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:d9111df737d1794b</id>
+    <title>BSidesSLC 2027 — Sandy, UT (USA) — 06/05/2027</title>
+    <link href="https://www.bsidesslc.org/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>BSidesSLC 2027 — Sandy, UT (USA) — 06/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:c588765dd2ff7634</id>
+    <title>Codegarden 2027 — Copenhagen (Denmark) — 07/06/2027</title>
+    <link href="https://codegarden.umbraco.com/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Codegarden 2027 — Copenhagen (Denmark) — 07/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:c1ee024faafedc4a</id>
+    <title>AASHE Canada Forum 2027 — Calgary (Canada) — 20/05/2027</title>
+    <link href="https://www.aashe.org/canada-forum"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>AASHE Canada Forum 2027 — Calgary (Canada) — 20/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:c1cb67e274b9f72f</id>
+    <title>Global Azure 2027 — Lisbon (Portugal) — 10/04/2027</title>
+    <link href="https://globalazure.pt/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Global Azure 2027 — Lisbon (Portugal) — 10/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:b55fc53c981da988</id>
+    <title>RenderATL 2027 — Atlanta, GA (USA) — 18/08/2027</title>
+    <link href="https://www.renderatl.com"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>RenderATL 2027 — Atlanta, GA (USA) — 18/08/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:aefe58509ef30e82</id>
+    <title>AGL All Member Meeting 2027 — Tokyo (Japan) — 11/05/2027</title>
+    <link href="https://sessionize.com/agl-all-member-meeting-japan-2027/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>AGL All Member Meeting 2027 — Tokyo (Japan) — 11/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:aab38680454cf5a9</id>
+    <title>AI Coding Summit 2027 — Amsterdam (Netherlands) — 20/05/2027</title>
+    <link href="https://aicodingsummit.com/amsterdam/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>AI Coding Summit 2027 — Amsterdam (Netherlands) — 20/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:9b2573a152170310</id>
+    <title>Global Power Platform and Agentic AI Summit 2027 — Aba (Nigeria) — 19/02/2027</title>
+    <link href="https://www.poweraisummit.com/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Global Power Platform and Agentic AI Summit 2027 — Aba (Nigeria) — 19/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:8993d853c9f98e70</id>
+    <title>The hidden costs of AI and the price of dependence 2027 — Paris (France) — 10/06/2027</title>
+    <link href="https://groupement-numerique.fr/road-to-geneva"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>The hidden costs of AI and the price of dependence 2027 — Paris (France) — 10/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:84e34e77c245a9bd</id>
+    <title>CYB3R DAYS Czechia 2027 — Prague (Czechia) — 07/09/2027</title>
+    <link href="https://www.cyb3r-days.com"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>CYB3R DAYS Czechia 2027 — Prague (Czechia) — 07/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:81990fa55270c86e</id>
+    <title>OWASP Global AppSec EU 2027 — Vienna (Austria) — 24/06/2027</title>
+    <link href="https://www.owasp.org"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>OWASP Global AppSec EU 2027 — Vienna (Austria) — 24/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:7d9de47933f0ff7f</id>
+    <title>AWS Community Day Australia Online 2027 — Online — 20/03/2027</title>
+    <link href="https://awscommunitydayaus.com/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>AWS Community Day Australia Online 2027 — Online — 20/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:7b12c6f19849a0be</id>
+    <title>BizApps LATAM Summit 2027 — Medellín (Colombia) — 02/03/2027</title>
+    <link href="https://bizappslatamsummit.com"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>BizApps LATAM Summit 2027 — Medellín (Colombia) — 02/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:752ed140d4eb4966</id>
+    <title>AI Conf 2027 — Milan (Italy) — 24/06/2027</title>
+    <link href="https://www.aiconf.it"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>AI Conf 2027 — Milan (Italy) — 24/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:65f98a4bc479e098</id>
+    <title>West Michigan M365 Community Day 2027 — Grand Rapids, MI (USA) — 25/03/2027</title>
+    <link href="https://sessionize.com/west-michigan-m365-community-day-2026-c/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>West Michigan M365 Community Day 2027 — Grand Rapids, MI (USA) — 25/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:5d4780382b1e5c49</id>
+    <title>AI-Ready — Tripoli (Libya) — 31/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-tripoli-presents-ai-ready-from-campus-to-caree/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>AI-Ready — Tripoli (Libya) — 31/12/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:5a0a8d1f3463a99f</id>
+    <title>StarWest 2027 — Anaheim, CA (USA) — 19/09/2027</title>
+    <link href="https://starwestconf.com/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>StarWest 2027 — Anaheim, CA (USA) — 19/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:59a2788c944c115b</id>
+    <title>Azure Bootcamp Switzerland 2027 — Bern (Switzerland) — 10/06/2027</title>
+    <link href="https://azurebootcamp.ch"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Azure Bootcamp Switzerland 2027 — Bern (Switzerland) — 10/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:5510397170259fa9</id>
+    <title>Azure AI Connect Online 2027 — Online — 02/03/2027</title>
+    <link href="https://www.ai-athens.gr"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Azure AI Connect Online 2027 — Online — 02/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:46d1f672a4b57bc4</id>
+    <title>CMS Conf 2027 — Gdynia (Poland) — 23/09/2027</title>
+    <link href="https://cmsconf.com"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>CMS Conf 2027 — Gdynia (Poland) — 23/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:3ec7e8277f1904ca</id>
+    <title>Global Power Platform Bootcamp 2027 — Pune (India) — 20/02/2027</title>
+    <link href="https://www.powerplatformbootcamp.com/2027/location-detail/?id=dddd2cfd-c5bc-f111-aad2-000d3ae9a84f&amp;city=Pune"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Global Power Platform Bootcamp 2027 — Pune (India) — 20/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:283efbc4b6b5ede6</id>
+    <title>Infobip Shift Zadar 2027 — Zadar (Croatia) — 12/09/2027</title>
+    <link href="https://shift.infobip.com/"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Infobip Shift Zadar 2027 — Zadar (Croatia) — 12/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:0b2d98bc76bd244b</id>
+    <title>Genesys AI 2027 — Chicago, IL (USA) — 21/04/2027</title>
+    <link href="https://luma.com/uuand2iz"/>
+    <published>2026-12-05T18:07:37Z</published>
+    <updated>2026-12-05T18:07:37Z</updated>
+    <summary>Genesys AI 2027 — Chicago, IL (USA) — 21/04/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:fed885c93a5fae5d</id>
     <title>PIVOTcon 2027 — Malaga (Spain) — 05/05/2027</title>
@@ -38,213 +246,5 @@
     <published>2026-12-04T04:29:37Z</published>
     <updated>2026-12-04T04:29:37Z</updated>
     <summary>ISPE Nordic Quality Summit 2027 — Göteborg (Sweden) — 06/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:cd28e710ae34f94a</id>
-    <title>Epitech Summit 2027 - Nice — Nice (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Nice — Nice (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:c5f38e6c2b9046a5</id>
-    <title>Epitech Summit 2027 - Strasbourg — Strasbourg (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Strasbourg — Strasbourg (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:c46fdfb459c8b49c</id>
-    <title>Epitech Summit 2027 - Bordeaux — Bordeaux (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Bordeaux — Bordeaux (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:be8b22a65a4d0f50</id>
-    <title>Epitech Summit 2027 - Moulins — Moulins (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Moulins — Moulins (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:b8714d2a034e2d24</id>
-    <title>Sunny Tech 2027 — Montpellier (France) — 01/07/2027</title>
-    <link href="https://sunny-tech.io/"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Sunny Tech 2027 — Montpellier (France) — 01/07/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:ae93fb8f9ca22bf1</id>
-    <title>DevFest Edirne — Edirne Merkez (Turkey) — 12/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-edirne-presents-devfest-edirne/"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>DevFest Edirne — Edirne Merkez (Turkey) — 12/12/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:adebb3fe5833bb9b</id>
-    <title>Embedded Open Source Summit Japan — Tokyo (Japan) — 06/12/2027</title>
-    <link href="https://events.linuxfoundation.org/embedded-open-source-summit-japan/"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Embedded Open Source Summit Japan — Tokyo (Japan) — 06/12/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:a08312a14f4ea66f</id>
-    <title>Devopsdays Portland — Portland, OR (USA) — 07/09/2027</title>
-    <link href="https://devopsdays.org/events/2027-portland-or"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Devopsdays Portland — Portland, OR (USA) — 07/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:9e8c47f0b422088e</id>
-    <title>Epitech Summit 2027 - Mulhouse — Mulhouse (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Mulhouse — Mulhouse (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:605750f4114f49d8</id>
-    <title>Epitech Summit 2027 - Paris — Paris (France) — 04/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Paris — Paris (France) — 04/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:5af6ddda51887569</id>
-    <title>Epitech Summit 2027 - Nancy — Nancy (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Nancy — Nancy (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:4e7c315c7efd64b7</id>
-    <title>Epitech Summit 2027 - Montpellier — Montpellier (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Montpellier — Montpellier (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:475b718bb26223a8</id>
-    <title>Epitech Summit 2027 - Lyon — Lyon (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Lyon — Lyon (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3e86760d4f5820f0</id>
-    <title>AI Software Factory Summit — Miami, FL (USA) — 22/02/2027</title>
-    <link href="https://moderne.ai/ai-software-factory/"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>AI Software Factory Summit — Miami, FL (USA) — 22/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:39ae1e87cd34d37f</id>
-    <title>AWS Women's Community Summit — San Francisco, CA (USA) — 08/03/2027</title>
-    <link href="https://awsbayarea.com/community-day/2027-womens-summit/"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>AWS Women's Community Summit — San Francisco, CA (USA) — 08/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:31ba0bffc856282d</id>
-    <title>Epitech Summit 2027 - La Réunion — Saint-André (La Réunion) — 03/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - La Réunion — Saint-André (La Réunion) — 03/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:299b25bd7f7649c5</id>
-    <title>Epitech Summit 2027 - Nantes — Nantes (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Nantes — Nantes (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:2628f853c29ce320</id>
-    <title>Epitech Summit 2027 - Lille — Lille (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Lille — Lille (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:1bb3075756b96e48</id>
-    <title>x402 {payload} North America — San Francisco (USA) — 08/02/2027</title>
-    <link href="https://events.linuxfoundation.org/x402-payload-north-america/"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>x402 {payload} North America — San Francisco (USA) — 08/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:012bd2aab3a965eb</id>
-    <title>Wintertech '27 — Aosta (Italy) — 07/02/2027</title>
-    <link href="https://wintertech.it"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Wintertech '27 — Aosta (Italy) — 07/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:00bd75e15a2e3d7f</id>
-    <title>Epitech Summit 2027 - Marseille — Marseille (France) — 02/02/2027</title>
-    <link href="https://conference-hall.io/epitech-summit-2027"/>
-    <published>2026-12-04T04:29:37Z</published>
-    <updated>2026-12-04T04:29:37Z</updated>
-    <summary>Epitech Summit 2027 - Marseille — Marseille (France) — 02/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:fd4db1ed2399a337</id>
-    <title>PGConf.DE 2027 — Essen (Germany) — 13/04/2027</title>
-    <link href="https://2027.pgconf.de/"/>
-    <published>2026-12-03T02:33:44Z</published>
-    <updated>2026-12-03T02:33:44Z</updated>
-    <summary>PGConf.DE 2027 — Essen (Germany) — 13/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:fa60575656017c0d</id>
-    <title>Global AI Bootcamp 2027 Valencia — Valencia (Spain) — 06/03/2027</title>
-    <link href="https://globalai.community/e/4gqz0wm2"/>
-    <published>2026-12-03T02:33:44Z</published>
-    <updated>2026-12-03T02:33:44Z</updated>
-    <summary>Global AI Bootcamp 2027 Valencia — Valencia (Spain) — 06/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:f34090bf21c839cc</id>
-    <title>FOSDEM PGDay 2027 — Brussels (Belgium) — 28/01/2027</title>
-    <link href="https://2027.fosdempgday.org/"/>
-    <published>2026-12-03T02:33:44Z</published>
-    <updated>2026-12-03T02:33:44Z</updated>
-    <summary>FOSDEM PGDay 2027 — Brussels (Belgium) — 28/01/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:ed3aa82c1b58a542</id>
-    <title>POSETTE: An Event for Postgres 2027 — Online — 30/03/2027</title>
-    <link href="https://posetteconf.com/2027/"/>
-    <published>2026-12-03T02:33:44Z</published>
-    <updated>2026-12-03T02:33:44Z</updated>
-    <summary>POSETTE: An Event for Postgres 2027 — Online — 30/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:e77882d1de42c246</id>
-    <title>GopherConAU 2027 — Sydney (Australia) — 10/11/2027</title>
-    <link href="https://gophercon.com.au/"/>
-    <published>2026-12-03T02:33:44Z</published>
-    <updated>2026-12-03T02:33:44Z</updated>
-    <summary>GopherConAU 2027 — Sydney (Australia) — 10/11/2027</summary>
   </entry>
 </feed>

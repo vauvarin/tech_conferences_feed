@@ -239,6 +239,13 @@
    "title": "Jfokus 2027",
    "url": "https://www.jfokus.se/"
   },
+  "024903942599aa0b": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-02-18",
+   "title": "Conf42 Software Factory 2027",
+   "url": "https://www.conf42.com/softwarefactory2027"
+  },
   "02533e516cc8827f": {
    "first_seen": "baseline",
    "place": "Zwolle (Netherlands)",
@@ -372,6 +379,13 @@
    "title": "Software Architecture Forum",
    "url": "https://conferences.isaqb.org/software-architecture-forum"
   },
+  "041867deb4d27d47": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Berlin (Germany)",
+   "start": "2027-10-27",
+   "title": "TechSummit 2027 in Berlin",
+   "url": "https://techsummit.io/berlin-2027"
+  },
   "0425edb220552418": {
    "first_seen": "baseline",
    "place": "Napa (USA)",
@@ -441,6 +455,13 @@
    "start": "2027-01-30",
    "title": "Data Saturday 2027",
    "url": "https://datasaturdays.com/Event/20260131-datasaturday0074"
+  },
+  "04e6924de1bc94f3": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "San Francisco, CA (USA)",
+   "start": "2027-04-16",
+   "title": "SREday San Francisco 2027 Q2",
+   "url": "https://sreday.com/2027-san-francisco-q2/"
   },
   "04f93e2281f18d0b": {
    "first_seen": "baseline",
@@ -756,6 +777,13 @@
    "start": "2026-04-18",
    "title": "Fork it! - Tunisia",
    "url": "https://www.forkit.community/events/2026-tunisia-tunis"
+  },
+  "08d10a39dff067e2": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-02-04",
+   "title": "Conf42 FinOps 2027",
+   "url": "https://www.conf42.com/finops2027"
   },
   "08d8618f931cf79f": {
    "first_seen": "baseline",
@@ -1176,6 +1204,13 @@
    "start": "2026-11-01",
    "title": "RustLab 2026",
    "url": "https://rustlab.it"
+  },
+  "0d09c6106c9aed1b": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-01-21",
+   "title": "Conf42 DevOps 2027",
+   "url": "https://www.conf42.com/devops2027"
   },
   "0d5add21464ca129": {
    "first_seen": "baseline",
@@ -2374,6 +2409,13 @@
    "title": "IEEE AIxVR 2026",
    "url": "https://aivr.science.uu.nl/2026/aixvr2026_dates.html"
   },
+  "1ba0fbbf62987057": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-10-14",
+   "title": "Conf42 Context Engineering 2027",
+   "url": "https://www.conf42.com/context2027"
+  },
   "1bb3075756b96e48": {
    "first_seen": "2026-12-04T04:29:37Z",
    "place": "San Francisco (USA)",
@@ -2478,6 +2520,13 @@
    "start": "2027-09-04",
    "title": "FrOSCon 2027",
    "url": "https://froscon.org/"
+  },
+  "1e3ae3760e844875": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Messina (Italy)",
+   "start": "2026-12-18",
+   "title": "GDG DevFest Messina 2026 Special Edition",
+   "url": "https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/"
   },
   "1e4fb60c54bcfd7a": {
    "first_seen": "baseline",
@@ -2786,6 +2835,13 @@
    "start": "2026-04-18",
    "title": "Global Azure Bootcamp 2026 Atlanta",
    "url": "https://community.globalazure.net/events/e2dd52c7-9eb9-452b-8d50-6c873f886479"
+  },
+  "21f5559efa9089bf": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-04-08",
+   "title": "Conf42 Infrastructure as Code 2027",
+   "url": "https://www.conf42.com/iac2027"
   },
   "220123884ecf52f7": {
    "first_seen": "baseline",
@@ -4033,6 +4089,13 @@
    "title": "DevFest Aba 2026",
    "url": "https://gdg.community.dev/events/details/google-gdg-aba-presents-devfest-aba-2026/"
   },
+  "2f230a052c88d154": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "London (UK)",
+   "start": "2027-05-13",
+   "title": "PLATFORMday London 2027 Q2",
+   "url": "https://platformday.com/2027-london-q2/"
+  },
   "2f2385f072bbb87c": {
    "first_seen": "baseline",
    "place": "Hyderabad (India)",
@@ -4670,6 +4733,13 @@
    "title": "AI for Developers",
    "url": "https://aiconference.dev/"
   },
+  "3671963f8449f035": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Feira de Santana (Brazil)",
+   "start": "2027-09-04",
+   "title": "Devopsdays Feira de Santana",
+   "url": "https://devopsdays.org/events/2027-feira-de-santana"
+  },
   "369272301ab14be4": {
    "first_seen": "baseline",
    "place": "Pituaçu (Brazil)",
@@ -4964,6 +5034,20 @@
    "title": "Lambda World",
    "url": "https://www.lambda.world"
   },
+  "39fb5bd36b2963dd": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-12-16",
+   "title": "Conf42 Chaos Engineering 2027",
+   "url": "https://www.conf42.com/chaos2027"
+  },
+  "3a10349487cf063a": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-03-18",
+   "title": "Conf42 DevSecOps 2027",
+   "url": "https://www.conf42.com/devsecops2027"
+  },
   "3a1ce9a662fb2f75": {
    "first_seen": "baseline",
    "place": "Zurich (Switzerland)",
@@ -5012,6 +5096,13 @@
    "start": "2027-02-16",
    "title": "Dynatrace Perform 2027",
    "url": "https://www.dynatrace.com/perform/"
+  },
+  "3ab3ebdaa888885e": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-05-27",
+   "title": "Conf42 Database DevOps 2027",
+   "url": "https://www.conf42.com/dbd2027"
   },
   "3ab6607ca0edf351": {
    "first_seen": "2026-11-15T16:25:21Z",
@@ -5222,6 +5313,13 @@
    "start": "2026-05-20",
    "title": "DevDays Europe",
    "url": "https://devdays.lt"
+  },
+  "3db7bebebcb5718c": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "New York, NY (USA)",
+   "start": "2027-03-02",
+   "title": "LLMday NYC 2027 Q1",
+   "url": "https://llmday.com/2027-nyc-q1/"
   },
   "3dcd1c377cc29f5e": {
    "first_seen": "2026-11-15T16:25:21Z",
@@ -5677,6 +5775,13 @@
    "start": "2026-05-22",
    "title": "MadVue",
    "url": "https://madvue.es"
+  },
+  "43734d04cda14fdf": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "New York, NY (USA)",
+   "start": "2027-06-10",
+   "title": "LLMday NYC 2027 Q2",
+   "url": "https://llmday.com/2027-nyc-q2/"
   },
   "4380208dd8149329": {
    "first_seen": "baseline",
@@ -6595,6 +6700,13 @@
    "title": "AWS Community Day Italy 2026",
    "url": "https://awscommunityday.it"
   },
+  "4e9e0e6acb365303": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "London (UK)",
+   "start": "2027-03-18",
+   "title": "SREday London 2027 Q1",
+   "url": "https://sreday.com/2027-london-q1/"
+  },
   "4ea7d9e662f801bb": {
    "first_seen": "baseline",
    "place": "Mysuru (India)",
@@ -7021,6 +7133,13 @@
    "start": "2026-09-16",
    "title": "London Tech Community Days - September 2026 Skills Workshop",
    "url": "https://www.meetup.com/the-techie-brunch-club/events/315513336"
+  },
+  "52bb84d1d0ae5893": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Bangalore (India)",
+   "start": "2026-12-31",
+   "title": "FUN OCaml 2026",
+   "url": "https://fun-ocaml.com/"
   },
   "52d52e5339e7b68c": {
    "first_seen": "baseline",
@@ -8373,6 +8492,13 @@
    "title": "CloudBrew 2026 - A two-day Microsoft Azure event",
    "url": "https://www.cloudbrew.be"
   },
+  "63221887294a7f3c": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Jersey City, NJ (USA)",
+   "start": "2026-01-28",
+   "title": "LF Decentralized Trust Member Summit",
+   "url": "https://www.lfdecentralizedtrust.org/member-summit-10th-anniversary"
+  },
   "632a3e5a6076234c": {
    "first_seen": "baseline",
    "place": "Bengaluru (India)",
@@ -8519,6 +8645,13 @@
    "start": "2027-05-25",
    "title": "WeTest Athens",
    "url": "https://www.wetest-athens.gr"
+  },
+  "64bf366efe48c427": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Nablus (Palestine)",
+   "start": "2026-12-15",
+   "title": "DevFest Nablus 2026",
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-an-najah-national-university-nablus-state-of-palestine-presents-devfest-2026-bridging-ai-amp-opportunities/"
   },
   "64cbbe7a22ce83e2": {
    "first_seen": "baseline",
@@ -9296,6 +9429,13 @@
    "start": "2026-04-10",
    "title": "WordCamp Vienna 2026",
    "url": "https://vienna.wordcamp.org/2026"
+  },
+  "6f195df963bf9017": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-11-18",
+   "title": "Conf42 Platform Engineering 2027",
+   "url": "https://www.conf42.com/platform2027"
   },
   "6f1d59f2ededf1eb": {
    "first_seen": "baseline",
@@ -10095,6 +10235,13 @@
    "title": "DevFest UofK| Digital Pass",
    "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-khartoum-khartoum-sudan-presents-devfest-uofk-digital-pass/"
   },
+  "79201dcef7751982": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Jersey City, NJ (USA)",
+   "start": "2026-12-15",
+   "title": "QCon AI New York 2026",
+   "url": "https://newyork.qcon.ai/?utm_source=eventlisting&utm_medium=referral&utm_campaign=medialisting_qainy26"
+  },
   "79226829e90f3193": {
    "first_seen": "baseline",
    "place": "São Paulo (Brazil)",
@@ -10816,6 +10963,13 @@
    "title": "DevFest Budapest 2026 - On Campus Conference",
    "url": "https://devfest.hu"
   },
+  "82d03606a3c6e1cc": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-09-09",
+   "title": "Conf42 AI Evals 2027",
+   "url": "https://www.conf42.com/aievals2027"
+  },
   "82f6cbdff5a21df7": {
    "first_seen": "baseline",
    "place": "Las Vegas, NV (USA)",
@@ -10857,6 +11011,13 @@
    "start": "2026-04-16",
    "title": "MiXiT 2026",
    "url": "https://mixitconf.org"
+  },
+  "83890c264473ed28": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-06-24",
+   "title": "Conf42 Feature Flags 2027",
+   "url": "https://www.conf42.com/featureflags2027"
   },
   "839d80548c7c36b5": {
    "first_seen": "baseline",
@@ -11103,6 +11264,13 @@
    "title": "Global Azure Rio 2026",
    "url": "https://azureusergroupsbrasil.com.br"
   },
+  "86804f2f64709371": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-03-04",
+   "title": "Conf42 Site Reliability Engineering (SRE) 2027",
+   "url": "https://www.conf42.com/sre2027"
+  },
   "86837318c77b066d": {
    "first_seen": "baseline",
    "place": "Stockholm (Sweden)",
@@ -11137,6 +11305,13 @@
    "start": "2027-05-17",
    "title": "Replay 2027",
    "url": "https://replay.temporal.io"
+  },
+  "86c30db1302f2b83": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "New York, NY (USA)",
+   "start": "2027-02-25",
+   "title": "PLATFORMday NYC 2027 Q1",
+   "url": "https://platformday.com/2027-nyc-q1/"
   },
   "86e56efa1f470645": {
    "first_seen": "baseline",
@@ -11396,6 +11571,13 @@
    "start": "2026-04-28",
    "title": "M365 Summit April 2026",
    "url": "https://events.m365-summits.de/M365Summit2830April2026#/"
+  },
+  "8ac97cb717f32b21": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Amsterdam (Netherlands)",
+   "start": "2027-06-24",
+   "title": "TechSummit 2027 in Amsterdam",
+   "url": "https://techsummit.io/amsterdam-2027"
   },
   "8ad3cac7abeb8eb3": {
    "first_seen": "baseline",
@@ -12439,6 +12621,13 @@
    "start": "2026-05-30",
    "title": "The Diana Initiative 2026 (Online Event)",
    "url": "https://www.dianainitiative.org"
+  },
+  "9875e1bb6e303242": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "New York, NY (USA)",
+   "start": "2027-02-26",
+   "title": "SREday NYC 2027 Q1",
+   "url": "https://sreday.com/2027-nyc-q1/"
   },
   "9898322580bae863": {
    "first_seen": "baseline",
@@ -13525,6 +13714,13 @@
    "title": "BSides Tirol",
    "url": "https://www.bsides.tirol/"
   },
+  "a4a02b647c19cea2": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-05-13",
+   "title": "Conf42 Agent DLC 2027",
+   "url": "https://www.conf42.com/agentdlc2027"
+  },
   "a4ab5bfa439a9cd8": {
    "first_seen": "2026-11-15T16:25:21Z",
    "place": "Alicante (Spain)",
@@ -13601,6 +13797,13 @@
    "start": "2026-05-19",
    "title": "PGConf.Dev 2026",
    "url": "https://2026.pgconf.dev/"
+  },
+  "a6833bdf7acd251c": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-09-23",
+   "title": "Conf42 AI Agents 2027",
+   "url": "https://www.conf42.com/agents2027"
   },
   "a68442d90ecc4c0d": {
    "first_seen": "baseline",
@@ -13783,6 +13986,13 @@
    "start": "2026-10-28",
    "title": "PlatformCon Live Day Sydney",
    "url": "https://sydney.platformcon.com/"
+  },
+  "a8f84af8ac761655": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Angamaly (India)",
+   "start": "2027-01-28",
+   "title": "CISC 2027",
+   "url": "https://cisc2027.vercel.app/"
   },
   "a907267a30629155": {
    "first_seen": "baseline",
@@ -14231,6 +14441,13 @@
    "start": "2026-07-14",
    "title": "eduWeb Summit 2026",
    "url": "https://www.eduwebsummit.com"
+  },
+  "af0c319d30d5ea81": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-06-10",
+   "title": "Conf42 AI Governance 2027",
+   "url": "https://www.conf42.com/aigovernance2027"
   },
   "af62f3db0050468c": {
    "first_seen": "baseline",
@@ -14778,6 +14995,13 @@
    "title": "Stripe Sessions 2026",
    "url": "https://register.stripesessions.com/2026"
   },
+  "b58aa77ba43585a6": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Austin, TX (USA)",
+   "start": "2027-05-11",
+   "title": "Devopsdays Austin",
+   "url": "https://devopsdays.org/events/2027-austin"
+  },
   "b598efe12f618f43": {
    "first_seen": "baseline",
    "place": "Chicago, IL (USA)",
@@ -14819,6 +15043,13 @@
    "start": "2026-10-10",
    "title": "DevFest 2026 Hackathon",
    "url": "https://gdg.community.dev/events/details/google-gdg-belgrade-presents-devfest-2026-hackathon/"
+  },
+  "b64058073bb1a903": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Warsaw (Poland)",
+   "start": "2027-02-24",
+   "title": "SREday Warsaw 2027 Q1",
+   "url": "https://sreday.com/2027-warsaw-q1/"
   },
   "b64af493b7533769": {
    "first_seen": "baseline",
@@ -17004,6 +17235,13 @@
    "title": "Open Compliance Summit 2027",
    "url": "https://events.linuxfoundation.org/open-compliance-summit-2027/"
   },
+  "d27d94767cf48ca2": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-08-19",
+   "title": "Conf42 Software Supply Chain Security 2027",
+   "url": "https://www.conf42.com/supplychain2027"
+  },
   "d2979b24f469b78c": {
    "first_seen": "baseline",
    "place": "Guadalajara (Mexico)",
@@ -17031,6 +17269,13 @@
    "start": "2026-05-11",
    "title": "DevOpsCon London",
    "url": "https://devopscon.io/london"
+  },
+  "d2e51447980d8c10": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2026-12-03",
+   "title": "Conf42 Chaos Engineering 2026",
+   "url": "https://www.conf42.com/chaos2026"
   },
   "d2eaad898c11f597": {
    "first_seen": "2026-12-09T21:15:39Z",
@@ -17374,6 +17619,13 @@
    "start": "2026-11-09",
    "title": "Observability Day North America",
    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/observability-day/"
+  },
+  "d7bdd0c71fb57325": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-12-02",
+   "title": "Conf42 Software Delivery 2027",
+   "url": "https://www.conf42.com/softwaredelivery2027"
   },
   "d7bdd0cfc2386018": {
    "first_seen": "baseline",
@@ -18943,6 +19195,13 @@
    "title": "SQLBits 2026",
    "url": "https://sqlbits.com/speak/"
   },
+  "e8df82079fb25a3c": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "Online",
+   "start": "2027-04-22",
+   "title": "Conf42 Tokenomics 2027",
+   "url": "https://www.conf42.com/tokenomics2027"
+  },
   "e8e4b9e4f9c9dea8": {
    "first_seen": "baseline",
    "place": "Online",
@@ -20307,6 +20566,13 @@
    "start": "2026-10-29",
    "title": "Pycon FR",
    "url": "https://www.pycon.fr/2026/"
+  },
+  "f80b5ec902ee12b9": {
+   "first_seen": "2026-12-13T21:51:43Z",
+   "place": "San Francisco, CA (USA)",
+   "start": "2027-04-15",
+   "title": "PLATFORMday San Francisco 2027 Q2",
+   "url": "https://platformday.com/2027-san-francisco-q2/"
   },
   "f8215a0fc3b890ed": {
    "first_seen": "baseline",

@@ -2,11 +2,107 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-13T21:51:43Z</updated>
+  <updated>2026-12-15T12:04:05Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:feab8edb764a55cf</id>
+    <title>Cloud Native Days Romania 2027 — Bucharest (Romania) — 24/05/2027</title>
+    <link href="https://www.cloudnativedays.ro/"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Cloud Native Days Romania 2027 — Bucharest (Romania) — 24/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:eb694a5d73ad88ff</id>
+    <title>Global Azure CollabDays 2027 — Quinto di Treviso (Italy) — 09/04/2027</title>
+    <link href="https://veneto.globalazure.it"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Global Azure CollabDays 2027 — Quinto di Treviso (Italy) — 09/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:dcbb8256d140d314</id>
+    <title>DDD North 2027 — Hull (UK) — 27/02/2027</title>
+    <link href="https://www.dddnorth.co.uk"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>DDD North 2027 — Hull (UK) — 27/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:7e73480a2417a5f4</id>
+    <title>Security BSides Dublin 2027 — Dublin (Ireland) — 22/05/2027</title>
+    <link href="https://www.bsidesdub.ie"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Security BSides Dublin 2027 — Dublin (Ireland) — 22/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:6b47bc1686ed8c49</id>
+    <title>ETHConf — New York, NY (USA) — 14/06/2027</title>
+    <link href="https://ethconf.com/r/DEVEVENTSAGENDA"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>ETHConf — New York, NY (USA) — 14/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:4b580860ff2db32d</id>
+    <title>Observability Conference Tokyo 2027 — Tokyo (Japan) — 05/11/2027</title>
+    <link href="https://o11ycon.jp/"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Observability Conference Tokyo 2027 — Tokyo (Japan) — 05/11/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:464857f0c2febcbf</id>
+    <title>Global Power Platform &amp; Agent Bootcamp Madrid 2027 — Madrid (Spain) — 20/02/2027</title>
+    <link href="https://www.meetup.com/es-ES/Power-Platform-Madrid/"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Global Power Platform &amp; Agent Bootcamp Madrid 2027 — Madrid (Spain) — 20/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:3feffd5b876101b6</id>
+    <title>Codemotion Roma 2027 — Rome (Italy) — 12/03/2027</title>
+    <link href="https://conferences.codemotion.com/roma/"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Codemotion Roma 2027 — Rome (Italy) — 12/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:2db03e238597ecc5</id>
+    <title>Salon Data &amp; IA Lyon 2027 — Lyon (France) — 01/04/2027</title>
+    <link href="https://salondata.fr"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Salon Data &amp; IA Lyon 2027 — Lyon (France) — 01/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:2d357ff54053e388</id>
+    <title>Twilio SIGNAL 2027 — San Francisco, CA (USA) — 13/04/2027</title>
+    <link href="https://signal.twilio.com/signal27/cfp"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>Twilio SIGNAL 2027 — San Francisco, CA (USA) — 13/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:1475636c3033e132</id>
+    <title>DevConf.CZ 2027 — Brno (Czechia) — 17/06/2027</title>
+    <link href="https://www.devconf.info/cz/"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>DevConf.CZ 2027 — Brno (Czechia) — 17/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:04bee4607dab13a3</id>
+    <title>WeTest Athens 2027 — Athens (Greece) — 25/05/2027</title>
+    <link href="https://www.wetest-athens.gr"/>
+    <published>2026-12-15T12:04:05Z</published>
+    <updated>2026-12-15T12:04:05Z</updated>
+    <summary>WeTest Athens 2027 — Athens (Greece) — 25/05/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:f80b5ec902ee12b9</id>
     <title>PLATFORMday San Francisco 2027 Q2 — San Francisco, CA (USA) — 15/04/2027</title>
@@ -150,101 +246,5 @@
     <published>2026-12-13T21:51:43Z</published>
     <updated>2026-12-13T21:51:43Z</updated>
     <summary>Conf42 Platform Engineering 2027 — Online — 18/11/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:64bf366efe48c427</id>
-    <title>DevFest Nablus 2026 — Nablus (Palestine) — 15/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-on-campus-an-najah-national-university-nablus-state-of-palestine-presents-devfest-2026-bridging-ai-amp-opportunities/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>DevFest Nablus 2026 — Nablus (Palestine) — 15/12/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:52bb84d1d0ae5893</id>
-    <title>FUN OCaml 2026 — Bangalore (India) — 31/12/2026</title>
-    <link href="https://fun-ocaml.com/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>FUN OCaml 2026 — Bangalore (India) — 31/12/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:4e9e0e6acb365303</id>
-    <title>SREday London 2027 Q1 — London (UK) — 18/03/2027</title>
-    <link href="https://sreday.com/2027-london-q1/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>SREday London 2027 Q1 — London (UK) — 18/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:43734d04cda14fdf</id>
-    <title>LLMday NYC 2027 Q2 — New York, NY (USA) — 10/06/2027</title>
-    <link href="https://llmday.com/2027-nyc-q2/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>LLMday NYC 2027 Q2 — New York, NY (USA) — 10/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3db7bebebcb5718c</id>
-    <title>LLMday NYC 2027 Q1 — New York, NY (USA) — 02/03/2027</title>
-    <link href="https://llmday.com/2027-nyc-q1/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>LLMday NYC 2027 Q1 — New York, NY (USA) — 02/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3ab3ebdaa888885e</id>
-    <title>Conf42 Database DevOps 2027 — Online — 27/05/2027</title>
-    <link href="https://www.conf42.com/dbd2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Database DevOps 2027 — Online — 27/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3a10349487cf063a</id>
-    <title>Conf42 DevSecOps 2027 — Online — 18/03/2027</title>
-    <link href="https://www.conf42.com/devsecops2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 DevSecOps 2027 — Online — 18/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:39fb5bd36b2963dd</id>
-    <title>Conf42 Chaos Engineering 2027 — Online — 16/12/2027</title>
-    <link href="https://www.conf42.com/chaos2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Chaos Engineering 2027 — Online — 16/12/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3671963f8449f035</id>
-    <title>Devopsdays Feira de Santana — Feira de Santana (Brazil) — 04/09/2027</title>
-    <link href="https://devopsdays.org/events/2027-feira-de-santana"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Devopsdays Feira de Santana — Feira de Santana (Brazil) — 04/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:2f230a052c88d154</id>
-    <title>PLATFORMday London 2027 Q2 — London (UK) — 13/05/2027</title>
-    <link href="https://platformday.com/2027-london-q2/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>PLATFORMday London 2027 Q2 — London (UK) — 13/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:21f5559efa9089bf</id>
-    <title>Conf42 Infrastructure as Code 2027 — Online — 08/04/2027</title>
-    <link href="https://www.conf42.com/iac2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Infrastructure as Code 2027 — Online — 08/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:1e3ae3760e844875</id>
-    <title>GDG DevFest Messina 2026 Special Edition — Messina (Italy) — 18/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>GDG DevFest Messina 2026 Special Edition — Messina (Italy) — 18/12/2026</summary>
   </entry>
 </feed>

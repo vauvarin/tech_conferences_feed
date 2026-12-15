@@ -442,6 +442,13 @@
    "title": "GS UK Virtual 2026",
    "url": "https://conferences.gse.org.uk/2026V"
   },
+  "04bee4607dab13a3": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Athens (Greece)",
+   "start": "2027-05-25",
+   "title": "WeTest Athens 2027",
+   "url": "https://www.wetest-athens.gr"
+  },
   "04c728f8afaf9029": {
    "first_seen": "baseline",
    "place": "Glasgow (UK)",
@@ -1820,6 +1827,13 @@
    "start": "2027-02-24",
    "title": "Norfolk Developers Conference 2027",
    "url": "https://nordevcon.com/"
+  },
+  "1475636c3033e132": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Brno (Czechia)",
+   "start": "2027-06-17",
+   "title": "DevConf.CZ 2027",
+   "url": "https://www.devconf.info/cz/"
   },
   "1481d1f4ffaef631": {
    "first_seen": "baseline",
@@ -3879,6 +3893,13 @@
    "title": "Global Azure London 2026",
    "url": "https://globalazure.net"
   },
+  "2d357ff54053e388": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "San Francisco, CA (USA)",
+   "start": "2027-04-13",
+   "title": "Twilio SIGNAL 2027",
+   "url": "https://signal.twilio.com/signal27/cfp"
+  },
   "2d3fdc57d9eccc6d": {
    "first_seen": "2026-11-26T03:37:59Z",
    "place": "Ramallah (Palestine)",
@@ -3906,6 +3927,13 @@
    "start": "2027-06-15",
    "title": "Accelerate Tomorrow AI Summit",
    "url": "https://www.acceleratetomorrow.com"
+  },
+  "2db03e238597ecc5": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Lyon (France)",
+   "start": "2027-04-01",
+   "title": "Salon Data & IA Lyon 2027",
+   "url": "https://salondata.fr"
   },
   "2dc37d181977b490": {
    "first_seen": "baseline",
@@ -5454,6 +5482,13 @@
    "title": "Open Community Experience",
    "url": "https://ocxconf.org"
   },
+  "3feffd5b876101b6": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Rome (Italy)",
+   "start": "2027-03-12",
+   "title": "Codemotion Roma 2027",
+   "url": "https://conferences.codemotion.com/roma/"
+  },
   "400116c926357f28": {
    "first_seen": "baseline",
    "place": "Hamburg (Germany)",
@@ -6035,6 +6070,13 @@
    "title": "UX Rotterdam",
    "url": "https://uxrotterdam.com"
   },
+  "464857f0c2febcbf": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Madrid (Spain)",
+   "start": "2027-02-20",
+   "title": "Global Power Platform & Agent Bootcamp Madrid 2027",
+   "url": "https://www.meetup.com/es-ES/Power-Platform-Madrid/"
+  },
   "466547dc715852b5": {
    "first_seen": "baseline",
    "place": "Online",
@@ -6440,6 +6482,13 @@
    "start": "2026-06-18",
    "title": "CIO Leaders Summit",
    "url": "https://focusnetwork.co/cio-leaders.com"
+  },
+  "4b580860ff2db32d": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Tokyo (Japan)",
+   "start": "2027-11-05",
+   "title": "Observability Conference Tokyo 2027",
+   "url": "https://o11ycon.jp/"
   },
   "4b61c435a3494162": {
    "first_seen": "baseline",
@@ -9157,6 +9206,13 @@
    "title": "AgentCamp Auckland 2026",
    "url": "https://www.meetup.com/meetup-group-lyenjapw/events/314634606/"
   },
+  "6b47bc1686ed8c49": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "New York, NY (USA)",
+   "start": "2027-06-14",
+   "title": "ETHConf",
+   "url": "https://ethconf.com/r/DEVEVENTSAGENDA"
+  },
   "6b6be21800e2b969": {
    "first_seen": "baseline",
    "place": "New Cairo 1 (Egypt)",
@@ -10647,6 +10703,13 @@
    "start": "2026-03-10",
    "title": "BlueHat IL",
    "url": "https://www.microsoftrnd.co.il/bluehatil/"
+  },
+  "7e73480a2417a5f4": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Dublin (Ireland)",
+   "start": "2027-05-22",
+   "title": "Security BSides Dublin 2027",
+   "url": "https://www.bsidesdub.ie"
   },
   "7e82d62186377b51": {
    "first_seen": "baseline",
@@ -18117,6 +18180,13 @@
    "title": "Data Saturday 2027",
    "url": "https://datasaturdays.com/Event/20260613-datasaturday0075"
   },
+  "dcbb8256d140d314": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Hull (UK)",
+   "start": "2027-02-27",
+   "title": "DDD North 2027",
+   "url": "https://www.dddnorth.co.uk"
+  },
   "dcd4df9dba4a5483": {
    "first_seen": "2026-11-29T17:57:01Z",
    "place": "Benguerir (Morocco)",
@@ -19495,6 +19565,13 @@
    "start": "2026-04-20",
    "title": "DevOpsCon Amsterdam",
    "url": "https://devopscon.io/amsterdam"
+  },
+  "eb694a5d73ad88ff": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Quinto di Treviso (Italy)",
+   "start": "2027-04-09",
+   "title": "Global Azure CollabDays 2027",
+   "url": "https://veneto.globalazure.it"
   },
   "eba7ff41e2b9277b": {
    "first_seen": "baseline",
@@ -21189,6 +21266,13 @@
    "start": "2026-04-22",
    "title": "NDC Sydney",
    "url": "https://ndcsydney.com"
+  },
+  "feab8edb764a55cf": {
+   "first_seen": "2026-12-15T12:04:05Z",
+   "place": "Bucharest (Romania)",
+   "start": "2027-05-24",
+   "title": "Cloud Native Days Romania 2027",
+   "url": "https://www.cloudnativedays.ro/"
   },
   "feaf99845b63dba9": {
    "first_seen": "baseline",

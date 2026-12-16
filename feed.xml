@@ -2,11 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-15T12:04:05Z</updated>
+  <updated>2026-12-16T05:59:18Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:d4520edac43d9623</id>
+    <title>Cloud Native Rejekts — Barcelona (Spain) — 13/03/2027</title>
+    <link href="https://cloud-native.rejekts.io/"/>
+    <published>2026-12-16T05:59:18Z</published>
+    <updated>2026-12-16T05:59:18Z</updated>
+    <summary>Cloud Native Rejekts — Barcelona (Spain) — 13/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:c2807d9ac5bb4d08</id>
+    <title>Univention Summit 2027 — Bremen (Germany) — 20/01/2027</title>
+    <link href="https://www.univention-summit.com/"/>
+    <published>2026-12-16T05:59:18Z</published>
+    <updated>2026-12-16T05:59:18Z</updated>
+    <summary>Univention Summit 2027 — Bremen (Germany) — 20/01/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:681342eb2a2c1a21</id>
+    <title>KubeCon + CloudNativeCon Japan 2027 — Yokohama (Japan) — 25/08/2027</title>
+    <link href="https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/"/>
+    <published>2026-12-16T05:59:18Z</published>
+    <updated>2026-12-16T05:59:18Z</updated>
+    <summary>KubeCon + CloudNativeCon Japan 2027 — Yokohama (Japan) — 25/08/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:feab8edb764a55cf</id>
     <title>Cloud Native Days Romania 2027 — Bucharest (Romania) — 24/05/2027</title>
@@ -222,29 +246,5 @@
     <published>2026-12-13T21:51:43Z</published>
     <updated>2026-12-13T21:51:43Z</updated>
     <summary>Conf42 Feature Flags 2027 — Online — 24/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:82d03606a3c6e1cc</id>
-    <title>Conf42 AI Evals 2027 — Online — 09/09/2027</title>
-    <link href="https://www.conf42.com/aievals2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 AI Evals 2027 — Online — 09/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:79201dcef7751982</id>
-    <title>QCon AI New York 2026 — Jersey City, NJ (USA) — 15/12/2026</title>
-    <link href="https://newyork.qcon.ai/?utm_source=eventlisting&amp;utm_medium=referral&amp;utm_campaign=medialisting_qainy26"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>QCon AI New York 2026 — Jersey City, NJ (USA) — 15/12/2026</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:6f195df963bf9017</id>
-    <title>Conf42 Platform Engineering 2027 — Online — 18/11/2027</title>
-    <link href="https://www.conf42.com/platform2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Platform Engineering 2027 — Online — 18/11/2027</summary>
   </entry>
 </feed>

@@ -8905,6 +8905,13 @@
    "title": "Build It Summit",
    "url": "https://builditsummit.com"
   },
+  "681342eb2a2c1a21": {
+   "first_seen": "2026-12-16T05:59:18Z",
+   "place": "Yokohama (Japan)",
+   "start": "2027-08-25",
+   "title": "KubeCon + CloudNativeCon Japan 2027",
+   "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/"
+  },
   "681fc7559f217d6b": {
    "first_seen": "baseline",
    "place": "Birmingham (UK)",
@@ -16087,6 +16094,13 @@
    "title": "SREday Barcelona 2026 Q2",
    "url": "https://sreday.com/2026-barcelona-q2/"
   },
+  "c2807d9ac5bb4d08": {
+   "first_seen": "2026-12-16T05:59:18Z",
+   "place": "Bremen (Germany)",
+   "start": "2027-01-20",
+   "title": "Univention Summit 2027",
+   "url": "https://www.univention-summit.com/"
+  },
   "c282f21c95628083": {
    "first_seen": "baseline",
    "place": "Knoxville, TN (USA)",
@@ -17458,6 +17472,13 @@
    "start": "2026-10-07",
    "title": "data2day",
    "url": "https://www.data2day.de"
+  },
+  "d4520edac43d9623": {
+   "first_seen": "2026-12-16T05:59:18Z",
+   "place": "Barcelona (Spain)",
+   "start": "2027-03-13",
+   "title": "Cloud Native Rejekts",
+   "url": "https://cloud-native.rejekts.io/"
   },
   "d45385f94df9724f": {
    "first_seen": "baseline",

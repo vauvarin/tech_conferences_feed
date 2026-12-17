@@ -2,11 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-16T05:59:18Z</updated>
+  <updated>2026-12-17T00:16:25Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:f585eea0a4740c34</id>
+    <title>Agentic Engineering Days Zurich 2027 — Zurich (Switzerland) — 17/11/2027</title>
+    <link href="https://www.agenticdays.com/"/>
+    <published>2026-12-17T00:16:25Z</published>
+    <updated>2026-12-17T00:16:25Z</updated>
+    <summary>Agentic Engineering Days Zurich 2027 — Zurich (Switzerland) — 17/11/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:ad8ecf8c09d4a921</id>
+    <title>Riviera DEV — Sophia Antipolis (France) — 05/07/2027</title>
+    <link href="https://rivieradev.fr/"/>
+    <published>2026-12-17T00:16:25Z</published>
+    <updated>2026-12-17T00:16:25Z</updated>
+    <summary>Riviera DEV — Sophia Antipolis (France) — 05/07/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:95513958c5fcbb71</id>
+    <title>Agentic Life Sciences Day 2027 — Basel (Switzerland) — 09/09/2027</title>
+    <link href="https://www.agenticlifesciencesday.com/"/>
+    <published>2026-12-17T00:16:25Z</published>
+    <updated>2026-12-17T00:16:25Z</updated>
+    <summary>Agentic Life Sciences Day 2027 — Basel (Switzerland) — 09/09/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:d4520edac43d9623</id>
     <title>Cloud Native Rejekts — Barcelona (Spain) — 13/03/2027</title>
@@ -222,29 +246,5 @@
     <published>2026-12-13T21:51:43Z</published>
     <updated>2026-12-13T21:51:43Z</updated>
     <summary>TechSummit 2027 in Amsterdam — Amsterdam (Netherlands) — 24/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:86c30db1302f2b83</id>
-    <title>PLATFORMday NYC 2027 Q1 — New York, NY (USA) — 25/02/2027</title>
-    <link href="https://platformday.com/2027-nyc-q1/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>PLATFORMday NYC 2027 Q1 — New York, NY (USA) — 25/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:86804f2f64709371</id>
-    <title>Conf42 Site Reliability Engineering (SRE) 2027 — Online — 04/03/2027</title>
-    <link href="https://www.conf42.com/sre2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Site Reliability Engineering (SRE) 2027 — Online — 04/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:83890c264473ed28</id>
-    <title>Conf42 Feature Flags 2027 — Online — 24/06/2027</title>
-    <link href="https://www.conf42.com/featureflags2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Feature Flags 2027 — Online — 24/06/2027</summary>
   </entry>
 </feed>

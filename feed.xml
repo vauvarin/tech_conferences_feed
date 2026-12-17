@@ -2,11 +2,235 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-17T00:16:25Z</updated>
+  <updated>2026-12-17T19:46:43Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:ee85a6c86a855005</id>
+    <title>Security BSides Budapest 2027 — Budapest (Hungary) — 13/05/2027</title>
+    <link href="https://bsidesbud.com/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>Security BSides Budapest 2027 — Budapest (Hungary) — 13/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:e99d81660f6a68e6</id>
+    <title>BSidesDayton 2027 — Dayton, OH (USA) — 15/05/2027</title>
+    <link href="https://bsidesdayton.com/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>BSidesDayton 2027 — Dayton, OH (USA) — 15/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:de8e2c3b2da5967d</id>
+    <title>CascadiaJS — Seattle, WA (USA) — 07/06/2027</title>
+    <link href="https://cascadiajs.com"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>CascadiaJS — Seattle, WA (USA) — 07/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:d4901beabfc16424</id>
+    <title>AGNTSummit Sydney 2027 — Sydney (Australia) — 16/06/2027</title>
+    <link href="https://events.linuxfoundation.org/agntsummit-sydney/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>AGNTSummit Sydney 2027 — Sydney (Australia) — 16/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:d1c36401f2ca1ddb</id>
+    <title>PlatformCon Live Day London 2027 — London (UK) — 22/06/2027</title>
+    <link href="https://platformcon.com/london"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>PlatformCon Live Day London 2027 — London (UK) — 22/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:d0f8ad577fb499dd</id>
+    <title>KCD Florida — Miami, FL (USA) — 19/02/2027</title>
+    <link href="https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Florida — Miami, FL (USA) — 19/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:cd3b406ee8c4f732</id>
+    <title>DevTalks 2027 — Bucharest (Romania) — 09/06/2027</title>
+    <link href="https://www.devtalks.ro/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>DevTalks 2027 — Bucharest (Romania) — 09/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:bd0fe3a952aed1a7</id>
+    <title>KCD Cairo 2027 — Cairo (Egypt) — 16/04/2027</title>
+    <link href="https://www.kcdcairo.com/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Cairo 2027 — Cairo (Egypt) — 16/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:b9be8dab42cf323e</id>
+    <title>PlatformCon Virtual Online 2027 — Online — 21/06/2027</title>
+    <link href="https://platformcon.com/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>PlatformCon Virtual Online 2027 — Online — 21/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:b8d8d9fe988d8e43</id>
+    <title>WeAreDevelopers World Congress 2027 — Berlin (Germany) — 14/07/2027</title>
+    <link href="https://worldcongress.dev"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>WeAreDevelopers World Congress 2027 — Berlin (Germany) — 14/07/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:aa369f14d9213955</id>
+    <title>KCD Beijing — Beijing (China) — 20/03/2027</title>
+    <link href="https://community2.cncf.io/kcd-beijing/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Beijing — Beijing (China) — 20/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:a8ca4c4881c59e23</id>
+    <title>KCD Bangkok — Bangkok (Thailand) — 25/03/2027</title>
+    <link href="https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Bangkok — Bangkok (Thailand) — 25/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:a828c04881722b38</id>
+    <title>AI Native DevCon 2027 — London (UK) — 07/06/2027</title>
+    <link href="https://aidevcon.io/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>AI Native DevCon 2027 — London (UK) — 07/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:a459b03f16f39d31</id>
+    <title>Association for Software Testing - CAST 2027 — Grand Rapids, MI (USA) — 03/08/2027</title>
+    <link href="https://sessionize.com/cast-2027/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>Association for Software Testing - CAST 2027 — Grand Rapids, MI (USA) — 03/08/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:99e61af62624ed5d</id>
+    <title>2027 Applied Machine Learning Conference — Charlottesville, VA (USA) — 15/04/2027</title>
+    <link href="https://appliedml.us"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>2027 Applied Machine Learning Conference — Charlottesville, VA (USA) — 15/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:97eeaa34f002f601</id>
+    <title>Directions Community Spanish BC Day 2027 — Dos Hermanas (Spain) — 20/04/2027</title>
+    <link href="https://www.directionsforpartners.com/spanish-bc-day-2027"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>Directions Community Spanish BC Day 2027 — Dos Hermanas (Spain) — 20/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:8e32cb7afff6a816</id>
+    <title>KCD Washington DC — Washington, DC (USA) — 13/04/2027</title>
+    <link href="https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Washington DC — Washington, DC (USA) — 13/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:8952d36311edc89f</id>
+    <title>KCD Hyderabad 2027 — Hyderabad (India) — 17/04/2027</title>
+    <link href="https://kcdhyd.in/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Hyderabad 2027 — Hyderabad (India) — 17/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:79bb7e390632ff58</id>
+    <title>BC TechDays 2027 — Antwerp (Belgium) — 15/06/2027</title>
+    <link href="https://bctechdays.com"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>BC TechDays 2027 — Antwerp (Belgium) — 15/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:53a0bca007a97b60</id>
+    <title>PyTorch Conference Europe 2027 — Amsterdam (Netherlands) — 08/04/2027</title>
+    <link href="https://events.linuxfoundation.org/pytorch-conference-europe/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>PyTorch Conference Europe 2027 — Amsterdam (Netherlands) — 08/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:48a007f11542fe9c</id>
+    <title>Global Power Platform &amp; Agent Bootcamp Online 2027 — Online — 19/02/2027</title>
+    <link href="https://luma.com/hv0armcm"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>Global Power Platform &amp; Agent Bootcamp Online 2027 — Online — 19/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:3e9152f6795b527e</id>
+    <title>WeAreDevelopers World Congress 2027 — San Jose, CA (USA) — 28/09/2027</title>
+    <link href="https://wearedevelopers.us"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>WeAreDevelopers World Congress 2027 — San Jose, CA (USA) — 28/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:35420a9fd6547259</id>
+    <title>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</title>
+    <link href="https://community2.cncf.io/kcd-guadalajara/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:3497a2608507bfd6</id>
+    <title>PlatformCon Live Day New York 2027 — New York, NY (USA) — 24/06/2027</title>
+    <link href="https://platformcon.com/new-york"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>PlatformCon Live Day New York 2027 — New York, NY (USA) — 24/06/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:2f02f2b9bf4845a5</id>
+    <title>Ekoparty Security Conference 2027 — Fort Lauderdale, FL (USA) — 14/05/2027</title>
+    <link href="https://www.ekoparty.org/miami"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>Ekoparty Security Conference 2027 — Fort Lauderdale, FL (USA) — 14/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:1446c572ef9802aa</id>
+    <title>MCTTP Munich Cyber Tactics, Techniques &amp; Procedures 2027 — Munich (Germany) — 16/09/2027</title>
+    <link href="https://www.mcttp.de"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>MCTTP Munich Cyber Tactics, Techniques &amp; Procedures 2027 — Munich (Germany) — 16/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:0ced9ac80d729f50</id>
+    <title>Global Power Platform Bootcamp 2027 — Buenos Aires (Argentina) — 19/02/2027</title>
+    <link href="https://www.powerplatformbootcamp.com/2027/location-detail/?id=0ae1dc2b-3ac5-f011-aa43-000d3af39bfd&amp;city=Buenos+Aires"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>Global Power Platform Bootcamp 2027 — Buenos Aires (Argentina) — 19/02/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:0b277c1fb034b006</id>
+    <title>KCD Pune — Pune (India) — 13/02/2027</title>
+    <link href="https://kcdpune.com/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Pune — Pune (India) — 13/02/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:f585eea0a4740c34</id>
     <title>Agentic Engineering Days Zurich 2027 — Zurich (Switzerland) — 17/11/2027</title>
@@ -22,229 +246,5 @@
     <published>2026-12-17T00:16:25Z</published>
     <updated>2026-12-17T00:16:25Z</updated>
     <summary>Riviera DEV — Sophia Antipolis (France) — 05/07/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:95513958c5fcbb71</id>
-    <title>Agentic Life Sciences Day 2027 — Basel (Switzerland) — 09/09/2027</title>
-    <link href="https://www.agenticlifesciencesday.com/"/>
-    <published>2026-12-17T00:16:25Z</published>
-    <updated>2026-12-17T00:16:25Z</updated>
-    <summary>Agentic Life Sciences Day 2027 — Basel (Switzerland) — 09/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:d4520edac43d9623</id>
-    <title>Cloud Native Rejekts — Barcelona (Spain) — 13/03/2027</title>
-    <link href="https://cloud-native.rejekts.io/"/>
-    <published>2026-12-16T05:59:18Z</published>
-    <updated>2026-12-16T05:59:18Z</updated>
-    <summary>Cloud Native Rejekts — Barcelona (Spain) — 13/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:c2807d9ac5bb4d08</id>
-    <title>Univention Summit 2027 — Bremen (Germany) — 20/01/2027</title>
-    <link href="https://www.univention-summit.com/"/>
-    <published>2026-12-16T05:59:18Z</published>
-    <updated>2026-12-16T05:59:18Z</updated>
-    <summary>Univention Summit 2027 — Bremen (Germany) — 20/01/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:681342eb2a2c1a21</id>
-    <title>KubeCon + CloudNativeCon Japan 2027 — Yokohama (Japan) — 25/08/2027</title>
-    <link href="https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/"/>
-    <published>2026-12-16T05:59:18Z</published>
-    <updated>2026-12-16T05:59:18Z</updated>
-    <summary>KubeCon + CloudNativeCon Japan 2027 — Yokohama (Japan) — 25/08/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:feab8edb764a55cf</id>
-    <title>Cloud Native Days Romania 2027 — Bucharest (Romania) — 24/05/2027</title>
-    <link href="https://www.cloudnativedays.ro/"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Cloud Native Days Romania 2027 — Bucharest (Romania) — 24/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:eb694a5d73ad88ff</id>
-    <title>Global Azure CollabDays 2027 — Quinto di Treviso (Italy) — 09/04/2027</title>
-    <link href="https://veneto.globalazure.it"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Global Azure CollabDays 2027 — Quinto di Treviso (Italy) — 09/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:dcbb8256d140d314</id>
-    <title>DDD North 2027 — Hull (UK) — 27/02/2027</title>
-    <link href="https://www.dddnorth.co.uk"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>DDD North 2027 — Hull (UK) — 27/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:7e73480a2417a5f4</id>
-    <title>Security BSides Dublin 2027 — Dublin (Ireland) — 22/05/2027</title>
-    <link href="https://www.bsidesdub.ie"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Security BSides Dublin 2027 — Dublin (Ireland) — 22/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:6b47bc1686ed8c49</id>
-    <title>ETHConf — New York, NY (USA) — 14/06/2027</title>
-    <link href="https://ethconf.com/r/DEVEVENTSAGENDA"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>ETHConf — New York, NY (USA) — 14/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:4b580860ff2db32d</id>
-    <title>Observability Conference Tokyo 2027 — Tokyo (Japan) — 05/11/2027</title>
-    <link href="https://o11ycon.jp/"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Observability Conference Tokyo 2027 — Tokyo (Japan) — 05/11/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:464857f0c2febcbf</id>
-    <title>Global Power Platform &amp; Agent Bootcamp Madrid 2027 — Madrid (Spain) — 20/02/2027</title>
-    <link href="https://www.meetup.com/es-ES/Power-Platform-Madrid/"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Global Power Platform &amp; Agent Bootcamp Madrid 2027 — Madrid (Spain) — 20/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3feffd5b876101b6</id>
-    <title>Codemotion Roma 2027 — Rome (Italy) — 12/03/2027</title>
-    <link href="https://conferences.codemotion.com/roma/"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Codemotion Roma 2027 — Rome (Italy) — 12/03/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:2db03e238597ecc5</id>
-    <title>Salon Data &amp; IA Lyon 2027 — Lyon (France) — 01/04/2027</title>
-    <link href="https://salondata.fr"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Salon Data &amp; IA Lyon 2027 — Lyon (France) — 01/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:2d357ff54053e388</id>
-    <title>Twilio SIGNAL 2027 — San Francisco, CA (USA) — 13/04/2027</title>
-    <link href="https://signal.twilio.com/signal27/cfp"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>Twilio SIGNAL 2027 — San Francisco, CA (USA) — 13/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:1475636c3033e132</id>
-    <title>DevConf.CZ 2027 — Brno (Czechia) — 17/06/2027</title>
-    <link href="https://www.devconf.info/cz/"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>DevConf.CZ 2027 — Brno (Czechia) — 17/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:04bee4607dab13a3</id>
-    <title>WeTest Athens 2027 — Athens (Greece) — 25/05/2027</title>
-    <link href="https://www.wetest-athens.gr"/>
-    <published>2026-12-15T12:04:05Z</published>
-    <updated>2026-12-15T12:04:05Z</updated>
-    <summary>WeTest Athens 2027 — Athens (Greece) — 25/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:f80b5ec902ee12b9</id>
-    <title>PLATFORMday San Francisco 2027 Q2 — San Francisco, CA (USA) — 15/04/2027</title>
-    <link href="https://platformday.com/2027-san-francisco-q2/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>PLATFORMday San Francisco 2027 Q2 — San Francisco, CA (USA) — 15/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:e8df82079fb25a3c</id>
-    <title>Conf42 Tokenomics 2027 — Online — 22/04/2027</title>
-    <link href="https://www.conf42.com/tokenomics2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Tokenomics 2027 — Online — 22/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:d7bdd0c71fb57325</id>
-    <title>Conf42 Software Delivery 2027 — Online — 02/12/2027</title>
-    <link href="https://www.conf42.com/softwaredelivery2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Software Delivery 2027 — Online — 02/12/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:d27d94767cf48ca2</id>
-    <title>Conf42 Software Supply Chain Security 2027 — Online — 19/08/2027</title>
-    <link href="https://www.conf42.com/supplychain2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Software Supply Chain Security 2027 — Online — 19/08/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:b64058073bb1a903</id>
-    <title>SREday Warsaw 2027 Q1 — Warsaw (Poland) — 24/02/2027</title>
-    <link href="https://sreday.com/2027-warsaw-q1/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>SREday Warsaw 2027 Q1 — Warsaw (Poland) — 24/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:b58aa77ba43585a6</id>
-    <title>Devopsdays Austin — Austin, TX (USA) — 11/05/2027</title>
-    <link href="https://devopsdays.org/events/2027-austin"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Devopsdays Austin — Austin, TX (USA) — 11/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:af0c319d30d5ea81</id>
-    <title>Conf42 AI Governance 2027 — Online — 10/06/2027</title>
-    <link href="https://www.conf42.com/aigovernance2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 AI Governance 2027 — Online — 10/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:a8f84af8ac761655</id>
-    <title>CISC 2027 — Angamaly (India) — 28/01/2027</title>
-    <link href="https://cisc2027.vercel.app/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>CISC 2027 — Angamaly (India) — 28/01/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:a6833bdf7acd251c</id>
-    <title>Conf42 AI Agents 2027 — Online — 23/09/2027</title>
-    <link href="https://www.conf42.com/agents2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 AI Agents 2027 — Online — 23/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:a4a02b647c19cea2</id>
-    <title>Conf42 Agent DLC 2027 — Online — 13/05/2027</title>
-    <link href="https://www.conf42.com/agentdlc2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>Conf42 Agent DLC 2027 — Online — 13/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:9875e1bb6e303242</id>
-    <title>SREday NYC 2027 Q1 — New York, NY (USA) — 26/02/2027</title>
-    <link href="https://sreday.com/2027-nyc-q1/"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>SREday NYC 2027 Q1 — New York, NY (USA) — 26/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:8ac97cb717f32b21</id>
-    <title>TechSummit 2027 in Amsterdam — Amsterdam (Netherlands) — 24/06/2027</title>
-    <link href="https://techsummit.io/amsterdam-2027"/>
-    <published>2026-12-13T21:51:43Z</published>
-    <updated>2026-12-13T21:51:43Z</updated>
-    <summary>TechSummit 2027 in Amsterdam — Amsterdam (Netherlands) — 24/06/2027</summary>
   </entry>
 </feed>

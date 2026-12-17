@@ -988,6 +988,13 @@
    "title": "DevFest Pwani 2026",
    "url": "https://gdg.community.dev/events/details/google-gdg-pwani-presents-devfest-pwani-2026/"
   },
+  "0b277c1fb034b006": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Pune (India)",
+   "start": "2027-02-13",
+   "title": "KCD Pune",
+   "url": "https://kcdpune.com/"
+  },
   "0b2d98bc76bd244b": {
    "first_seen": "2026-12-05T18:07:37Z",
    "place": "Chicago, IL (USA)",
@@ -1197,6 +1204,13 @@
    "start": "2026-09-21",
    "title": "Targeting Quality 2026",
    "url": "https://targetingquality.ca/"
+  },
+  "0ced9ac80d729f50": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Buenos Aires (Argentina)",
+   "start": "2027-02-19",
+   "title": "Global Power Platform Bootcamp 2027",
+   "url": "https://www.powerplatformbootcamp.com/2027/location-detail/?id=0ae1dc2b-3ac5-f011-aa43-000d3af39bfd&city=Buenos+Aires"
   },
   "0d01d4a5bcdded3d": {
    "first_seen": "baseline",
@@ -1813,6 +1827,13 @@
    "start": "2026-10-23",
    "title": "DevFest Mbarara 2026",
    "url": "https://gdg.community.dev/events/details/google-gdg-cloud-mbarara-presents-devfest-mbarara-2026/"
+  },
+  "1446c572ef9802aa": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Munich (Germany)",
+   "start": "2027-09-16",
+   "title": "MCTTP Munich Cyber Tactics, Techniques & Procedures 2027",
+   "url": "https://www.mcttp.de"
   },
   "14697b6500fa4b31": {
    "first_seen": "baseline",
@@ -4096,6 +4117,13 @@
    "title": "Apac Microsoft Fabric + Microsoft SQL Community Conference 2027",
    "url": "https://fabricsqlconf.com/"
   },
+  "2f02f2b9bf4845a5": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Fort Lauderdale, FL (USA)",
+   "start": "2027-05-14",
+   "title": "Ekoparty Security Conference 2027",
+   "url": "https://www.ekoparty.org/miami"
+  },
   "2f071ca6ad62b4a7": {
    "first_seen": "baseline",
    "place": "Doha (Qatar)",
@@ -4635,6 +4663,13 @@
    "title": "DevFest 2026 Cluj-Napoca",
    "url": "https://gdg.community.dev/events/details/google-gdg-cluj-napoca-presents-devfest-2026-cluj-napoca-1/"
   },
+  "3497a2608507bfd6": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "New York, NY (USA)",
+   "start": "2027-06-24",
+   "title": "PlatformCon Live Day New York 2027",
+   "url": "https://platformcon.com/new-york"
+  },
   "349ddd34dbfd567a": {
    "first_seen": "baseline",
    "place": "Cincinnati, OH (USA)",
@@ -4655,6 +4690,13 @@
    "start": "2026-04-08",
    "title": "Microsoft JDConf 2026",
    "url": "https://jdconf.com"
+  },
+  "35420a9fd6547259": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Guadalajara (Mexico)",
+   "start": "2027-04-24",
+   "title": "KCD Guadalajara",
+   "url": "https://community2.cncf.io/kcd-guadalajara/"
   },
   "354aa7c6fdf59a98": {
    "first_seen": "baseline",
@@ -5376,6 +5418,13 @@
    "start": "2027-02-22",
    "title": "AI Software Factory Summit",
    "url": "https://moderne.ai/ai-software-factory/"
+  },
+  "3e9152f6795b527e": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "San Jose, CA (USA)",
+   "start": "2027-09-28",
+   "title": "WeAreDevelopers World Congress 2027",
+   "url": "https://wearedevelopers.us"
   },
   "3ec7e8277f1904ca": {
    "first_seen": "2026-12-05T18:07:37Z",
@@ -6258,6 +6307,13 @@
    "start": "2027-05-27",
    "title": "Security Fest",
    "url": "https://securityfest.com/"
+  },
+  "48a007f11542fe9c": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Online",
+   "start": "2027-02-19",
+   "title": "Global Power Platform & Agent Bootcamp Online 2027",
+   "url": "https://luma.com/hv0armcm"
   },
   "48aab9b6cc1f3bb3": {
    "first_seen": "2026-11-07T17:45:58Z",
@@ -7266,6 +7322,13 @@
    "start": "2026-09-25",
    "title": "The AI Pivot Conference",
    "url": "https://theaipivot.ai/events/anaheim-2026/home.aspx"
+  },
+  "53a0bca007a97b60": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Amsterdam (Netherlands)",
+   "start": "2027-04-08",
+   "title": "PyTorch Conference Europe 2027",
+   "url": "https://events.linuxfoundation.org/pytorch-conference-europe/"
   },
   "53b34d50ab68bc06": {
    "first_seen": "baseline",
@@ -10354,6 +10417,13 @@
    "title": "TokioConf 2027",
    "url": "https://www.tokioconf.com/"
   },
+  "79bb7e390632ff58": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Antwerp (Belgium)",
+   "start": "2027-06-15",
+   "title": "BC TechDays 2027",
+   "url": "https://bctechdays.com"
+  },
   "79f259ec58b45d60": {
    "first_seen": "baseline",
    "place": "Seoul (South Korea)",
@@ -11579,6 +11649,13 @@
    "title": "DevFest KC 2026",
    "url": "https://devfestkc.com"
   },
+  "8952d36311edc89f": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Hyderabad (India)",
+   "start": "2027-04-17",
+   "title": "KCD Hyderabad 2027",
+   "url": "https://kcdhyd.in/"
+  },
   "897f7f48dc011846": {
    "first_seen": "baseline",
    "place": "Greenville, SC (USA)",
@@ -11929,6 +12006,13 @@
    "title": "MCP Community Connect - Bengaluru",
    "url": "https://globalai.community/e/bd1o37ln"
   },
+  "8e32cb7afff6a816": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Washington, DC (USA)",
+   "start": "2027-04-13",
+   "title": "KCD Washington DC",
+   "url": "https://community2.cncf.io/events/details/cncf-kcd-washington-dc-presents-kcd-washington-dc-1/"
+  },
   "8e3c28551239aeb1": {
    "first_seen": "baseline",
    "place": "Brussels (Belgium)",
@@ -12089,6 +12173,13 @@
    "start": "2026-02-12",
    "title": "LLMday Warsaw 2026 Q1",
    "url": "https://llmday.com/2026-warsaw-q1/"
+  },
+  "912a5fb9f0ce4b47": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Recife (Brazil)",
+   "start": "2026-12-11",
+   "title": "Devopsdays Recife",
+   "url": "https://devopsdays.org/events/2027-recife"
   },
   "915936bcef7dfdab": {
    "first_seen": "baseline",
@@ -12650,6 +12741,13 @@
    "title": "Web Day 2026",
    "url": "https://www.webdayconf.it/"
   },
+  "97eeaa34f002f601": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Dos Hermanas (Spain)",
+   "start": "2027-04-20",
+   "title": "Directions Community Spanish BC Day 2027",
+   "url": "https://www.directionsforpartners.com/spanish-bc-day-2027"
+  },
   "97ffb6f88f285bdd": {
    "first_seen": "baseline",
    "place": "Billund (Denmark)",
@@ -12803,6 +12901,13 @@
    "start": "2026-01-24",
    "title": "Architecture Crash Conf",
    "url": "https://fwdays.com/en/event/fwdays-everlabs-cherkasy-architecture-crash-conf"
+  },
+  "99e61af62624ed5d": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Charlottesville, VA (USA)",
+   "start": "2027-04-15",
+   "title": "2027 Applied Machine Learning Conference",
+   "url": "https://appliedml.us"
   },
   "9a006dbd701491a0": {
    "first_seen": "baseline",
@@ -13770,6 +13875,13 @@
    "title": "OpenSearchCon India",
    "url": "https://events.linuxfoundation.org/opensearchcon-india/"
   },
+  "a459b03f16f39d31": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Grand Rapids, MI (USA)",
+   "start": "2027-08-03",
+   "title": "Association for Software Testing - CAST 2027",
+   "url": "https://sessionize.com/cast-2027/"
+  },
   "a468fcdf40d01523": {
    "first_seen": "baseline",
    "place": "Brussels (Belgium)",
@@ -14015,6 +14127,13 @@
    "title": "LinuxFest Northwest",
    "url": "https://www.linuxfestnorthwest.org/"
   },
+  "a828c04881722b38": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "London (UK)",
+   "start": "2027-06-07",
+   "title": "AI Native DevCon 2027",
+   "url": "https://aidevcon.io/"
+  },
   "a84509db3ebd36c4": {
    "first_seen": "baseline",
    "place": "Austin, TX (USA)",
@@ -14056,6 +14175,13 @@
    "start": "2027-05-18",
    "title": "BA & Beyond Europe Luxembourg 2027",
    "url": "https://ba-beyond.eu"
+  },
+  "a8ca4c4881c59e23": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Bangkok (Thailand)",
+   "start": "2027-03-25",
+   "title": "KCD Bangkok",
+   "url": "https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9"
   },
   "a8dafeda1a20c99f": {
    "first_seen": "baseline",
@@ -14175,6 +14301,13 @@
    "start": "2027-06-28",
    "title": "DWX",
    "url": "https://www.developer-world.com/dwx"
+  },
+  "aa369f14d9213955": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Beijing (China)",
+   "start": "2027-03-20",
+   "title": "KCD Beijing",
+   "url": "https://community2.cncf.io/kcd-beijing/"
   },
   "aa6d9170641326d6": {
    "first_seen": "baseline",
@@ -15345,6 +15478,13 @@
    "title": "Microsoft TechCon 365, PWRCON & DATACON 2026",
    "url": "https://www.techcon365.com/Seattle"
   },
+  "b8d8d9fe988d8e43": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Berlin (Germany)",
+   "start": "2027-07-14",
+   "title": "WeAreDevelopers World Congress 2027",
+   "url": "https://worldcongress.dev"
+  },
   "b8e3194e6869025b": {
    "first_seen": "baseline",
    "place": "Barranquilla (Colombia)",
@@ -15421,6 +15561,13 @@
    "start": "2026-03-11",
    "title": "MCP Conference New York",
    "url": "https://www.mcp-conference.com"
+  },
+  "b9be8dab42cf323e": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Online",
+   "start": "2027-06-21",
+   "title": "PlatformCon Virtual Online 2027",
+   "url": "https://platformcon.com/"
   },
   "b9becabdabbf695a": {
    "first_seen": "baseline",
@@ -15617,6 +15764,13 @@
    "start": "2026-10-26",
    "title": "webinale Munich 2026",
    "url": "https://webinale.com/munich/"
+  },
+  "bd0fe3a952aed1a7": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Cairo (Egypt)",
+   "start": "2027-04-16",
+   "title": "KCD Cairo 2027",
+   "url": "https://www.kcdcairo.com/"
   },
   "bd1c9ad841aaa8e1": {
    "first_seen": "baseline",
@@ -16857,6 +17011,13 @@
    "title": "Epitech Summit 2027 - Nice",
    "url": "https://conference-hall.io/epitech-summit-2027"
   },
+  "cd3b406ee8c4f732": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Bucharest (Romania)",
+   "start": "2027-06-09",
+   "title": "DevTalks 2027",
+   "url": "https://www.devtalks.ro/"
+  },
   "cd3cc9337a38d7c3": {
    "first_seen": "baseline",
    "place": "Paris (France)",
@@ -17242,6 +17403,13 @@
    "title": "Global Power Platform Bootcamp 2026 Paraguay",
    "url": "https://www.eventbrite.es/e/global-power-platform-bootcamp-2026-paraguay-tickets-1976515334572"
   },
+  "d0f8ad577fb499dd": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Miami, FL (USA)",
+   "start": "2027-02-19",
+   "title": "KCD Florida",
+   "url": "https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/"
+  },
   "d103fb1a6fc892b6": {
    "first_seen": "baseline",
    "place": "Brussels (Belgium)",
@@ -17269,6 +17437,13 @@
    "start": "2026-07-13",
    "title": "SciPy 2026",
    "url": "https://www.scipy2026.scipy.org/"
+  },
+  "d1c36401f2ca1ddb": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "London (UK)",
+   "start": "2027-06-22",
+   "title": "PlatformCon Live Day London 2027",
+   "url": "https://platformcon.com/london"
   },
   "d206d20cfd107e70": {
    "first_seen": "baseline",
@@ -17507,6 +17682,13 @@
    "start": "2027-06-03",
    "title": "AlpesCraft 2027",
    "url": "https://www.alpescraft.fr/"
+  },
+  "d4901beabfc16424": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Sydney (Australia)",
+   "start": "2027-06-16",
+   "title": "AGNTSummit Sydney 2027",
+   "url": "https://events.linuxfoundation.org/agntsummit-sydney/"
   },
   "d49661c9c3d79561": {
    "first_seen": "baseline",
@@ -18382,6 +18564,13 @@
    "start": "2026-06-17",
    "title": "AI Community Days (AICD) Montréal 2026",
    "url": "https://www.communitydays.org/event/2026-06-17/ai-community-days-aicd-montreal-2026"
+  },
+  "de8e2c3b2da5967d": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Seattle, WA (USA)",
+   "start": "2027-06-07",
+   "title": "CascadiaJS",
+   "url": "https://cascadiajs.com"
   },
   "de9cad03f4121f5f": {
    "first_seen": "baseline",
@@ -19377,6 +19566,13 @@
    "title": "DevOpsDays Tel Aviv TLV 2026",
    "url": "https://devopsdays.org/events/2026-tel-aviv"
   },
+  "e99d81660f6a68e6": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Dayton, OH (USA)",
+   "start": "2027-05-15",
+   "title": "BSidesDayton 2027",
+   "url": "https://bsidesdayton.com/"
+  },
   "e9b4a4a842bed569": {
    "first_seen": "2026-11-18T00:59:55Z",
    "place": "London (UK)",
@@ -19866,6 +20062,13 @@
    "start": "2026-11-04",
    "title": "rvatech/ Women in Technology Conference",
    "url": "https://rvatech.com/rvatech-events/rvatech-women-in-technology-conference/"
+  },
+  "ee85a6c86a855005": {
+   "first_seen": "2026-12-17T19:46:43Z",
+   "place": "Budapest (Hungary)",
+   "start": "2027-05-13",
+   "title": "Security BSides Budapest 2027",
+   "url": "https://bsidesbud.com/"
   },
   "eea3f2ad3484172a": {
    "first_seen": "baseline",

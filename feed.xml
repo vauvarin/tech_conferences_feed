@@ -2,11 +2,59 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-18T00:43:54Z</updated>
+  <updated>2026-12-18T17:44:54Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:f9990c6253c23353</id>
+    <title>DataCraft 2027 — Tel Aviv (Israel) — 31/03/2027</title>
+    <link href="https://datacraft.build/"/>
+    <published>2026-12-18T17:44:54Z</published>
+    <updated>2026-12-18T17:44:54Z</updated>
+    <summary>DataCraft 2027 — Tel Aviv (Israel) — 31/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:e767af382dd1d564</id>
+    <title>DevFest İstanbul'a Birlikte Gidiyoruz! — Şişli (Turkey) — 19/12/2026</title>
+    <link href="https://gdg.community.dev/events/details/google-gdg-on-campus-kastamonu-university-kastamonu-turkiye-presents-devfest-istanbula-birlikte-gidiyoruz/"/>
+    <published>2026-12-18T17:44:54Z</published>
+    <updated>2026-12-18T17:44:54Z</updated>
+    <summary>DevFest İstanbul'a Birlikte Gidiyoruz! — Şişli (Turkey) — 19/12/2026</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:e55896f03aa181fd</id>
+    <title>Open Source AI Workshops 2027 — Fribourg (Switzerland) — 06/04/2027</title>
+    <link href="https://pretalx.com/open-source-ai-workshops-2027/"/>
+    <published>2026-12-18T17:44:54Z</published>
+    <updated>2026-12-18T17:44:54Z</updated>
+    <summary>Open Source AI Workshops 2027 — Fribourg (Switzerland) — 06/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:b0175e2d62d75e8f</id>
+    <title>KCD Helsinki 2027 — Helsinki (Finland) — 19/05/2027</title>
+    <link href="https://kcdhelsinki.fi/"/>
+    <published>2026-12-18T17:44:54Z</published>
+    <updated>2026-12-18T17:44:54Z</updated>
+    <summary>KCD Helsinki 2027 — Helsinki (Finland) — 19/05/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:44a08d465e057528</id>
+    <title>Open Source Multitudes — Hannover (Germany) — 03/03/2027</title>
+    <link href="https://open-source-multitudes.de/"/>
+    <published>2026-12-18T17:44:54Z</published>
+    <updated>2026-12-18T17:44:54Z</updated>
+    <summary>Open Source Multitudes — Hannover (Germany) — 03/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:0930e399821622fc</id>
+    <title>Open Education Day 2027 — Bern (Switzerland) — 22/05/2027</title>
+    <link href="https://openeducationday.ch/"/>
+    <published>2026-12-18T17:44:54Z</published>
+    <updated>2026-12-18T17:44:54Z</updated>
+    <summary>Open Education Day 2027 — Bern (Switzerland) — 22/05/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:5d94324e18cdd67f</id>
     <title>Cyber Security For Critical Assets #CS4CA — London (UK) — 29/09/2027</title>
@@ -198,53 +246,5 @@
     <published>2026-12-17T19:46:43Z</published>
     <updated>2026-12-17T19:46:43Z</updated>
     <summary>WeAreDevelopers World Congress 2027 — San Jose, CA (USA) — 28/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:35420a9fd6547259</id>
-    <title>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</title>
-    <link href="https://community2.cncf.io/kcd-guadalajara/"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3497a2608507bfd6</id>
-    <title>PlatformCon Live Day New York 2027 — New York, NY (USA) — 24/06/2027</title>
-    <link href="https://platformcon.com/new-york"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>PlatformCon Live Day New York 2027 — New York, NY (USA) — 24/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:2f02f2b9bf4845a5</id>
-    <title>Ekoparty Security Conference 2027 — Fort Lauderdale, FL (USA) — 14/05/2027</title>
-    <link href="https://www.ekoparty.org/miami"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>Ekoparty Security Conference 2027 — Fort Lauderdale, FL (USA) — 14/05/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:1446c572ef9802aa</id>
-    <title>MCTTP Munich Cyber Tactics, Techniques &amp; Procedures 2027 — Munich (Germany) — 16/09/2027</title>
-    <link href="https://www.mcttp.de"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>MCTTP Munich Cyber Tactics, Techniques &amp; Procedures 2027 — Munich (Germany) — 16/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:0ced9ac80d729f50</id>
-    <title>Global Power Platform Bootcamp 2027 — Buenos Aires (Argentina) — 19/02/2027</title>
-    <link href="https://www.powerplatformbootcamp.com/2027/location-detail/?id=0ae1dc2b-3ac5-f011-aa43-000d3af39bfd&amp;city=Buenos+Aires"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>Global Power Platform Bootcamp 2027 — Buenos Aires (Argentina) — 19/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:0b277c1fb034b006</id>
-    <title>KCD Pune — Pune (India) — 13/02/2027</title>
-    <link href="https://kcdpune.com/"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>KCD Pune — Pune (India) — 13/02/2027</summary>
   </entry>
 </feed>

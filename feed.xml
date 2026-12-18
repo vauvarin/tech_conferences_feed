@@ -2,11 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-17T19:46:43Z</updated>
+  <updated>2026-12-18T00:43:54Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:5d94324e18cdd67f</id>
+    <title>Cyber Security For Critical Assets #CS4CA — London (UK) — 29/09/2027</title>
+    <link href="https://europe.cs4ca.com/"/>
+    <published>2026-12-18T00:43:54Z</published>
+    <updated>2026-12-18T00:43:54Z</updated>
+    <summary>Cyber Security For Critical Assets #CS4CA — London (UK) — 29/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:3e047a11dceaeff4</id>
+    <title>ISA OT Cybersecurity Summit — Athens (Greece) — 16/06/2027</title>
+    <link href="https://otcs.isa.org/"/>
+    <published>2026-12-18T00:43:54Z</published>
+    <updated>2026-12-18T00:43:54Z</updated>
+    <summary>ISA OT Cybersecurity Summit — Athens (Greece) — 16/06/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:ee85a6c86a855005</id>
     <title>Security BSides Budapest 2027 — Budapest (Hungary) — 13/05/2027</title>
@@ -230,21 +246,5 @@
     <published>2026-12-17T19:46:43Z</published>
     <updated>2026-12-17T19:46:43Z</updated>
     <summary>KCD Pune — Pune (India) — 13/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:f585eea0a4740c34</id>
-    <title>Agentic Engineering Days Zurich 2027 — Zurich (Switzerland) — 17/11/2027</title>
-    <link href="https://www.agenticdays.com/"/>
-    <published>2026-12-17T00:16:25Z</published>
-    <updated>2026-12-17T00:16:25Z</updated>
-    <summary>Agentic Engineering Days Zurich 2027 — Zurich (Switzerland) — 17/11/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:ad8ecf8c09d4a921</id>
-    <title>Riviera DEV — Sophia Antipolis (France) — 05/07/2027</title>
-    <link href="https://rivieradev.fr/"/>
-    <published>2026-12-17T00:16:25Z</published>
-    <updated>2026-12-17T00:16:25Z</updated>
-    <summary>Riviera DEV — Sophia Antipolis (France) — 05/07/2027</summary>
   </entry>
 </feed>

@@ -5398,6 +5398,13 @@
    "title": "OffensiveCon 2027",
    "url": "https://pretalx.com/offensivecon27/"
   },
+  "3e047a11dceaeff4": {
+   "first_seen": "2026-12-18T00:43:54Z",
+   "place": "Athens (Greece)",
+   "start": "2027-06-16",
+   "title": "ISA OT Cybersecurity Summit",
+   "url": "https://otcs.isa.org/"
+  },
   "3e17e94710a84074": {
    "first_seen": "baseline",
    "place": "Berlin (Germany)",
@@ -8204,6 +8211,13 @@
    "start": "2026-08-01",
    "title": "Perth 2026",
    "url": "https://globalsecurity.community/chapters/perth/"
+  },
+  "5d94324e18cdd67f": {
+   "first_seen": "2026-12-18T00:43:54Z",
+   "place": "London (UK)",
+   "start": "2027-09-29",
+   "title": "Cyber Security For Critical Assets #CS4CA",
+   "url": "https://europe.cs4ca.com/"
   },
   "5db582e6270c3afc": {
    "first_seen": "baseline",

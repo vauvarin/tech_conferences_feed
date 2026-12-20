@@ -16,14 +16,6 @@
     <summary>DataCraft 2027 — Tel Aviv (Israel) — 31/03/2027</summary>
   </entry>
   <entry>
-    <id>urn:developers-events:e767af382dd1d564</id>
-    <title>DevFest İstanbul'a Birlikte Gidiyoruz! — Şişli (Turkey) — 19/12/2026</title>
-    <link href="https://gdg.community.dev/events/details/google-gdg-on-campus-kastamonu-university-kastamonu-turkiye-presents-devfest-istanbula-birlikte-gidiyoruz/"/>
-    <published>2026-12-18T17:44:54Z</published>
-    <updated>2026-12-18T17:44:54Z</updated>
-    <summary>DevFest İstanbul'a Birlikte Gidiyoruz! — Şişli (Turkey) — 19/12/2026</summary>
-  </entry>
-  <entry>
     <id>urn:developers-events:e55896f03aa181fd</id>
     <title>Open Source AI Workshops 2027 — Fribourg (Switzerland) — 06/04/2027</title>
     <link href="https://pretalx.com/open-source-ai-workshops-2027/"/>
@@ -246,5 +238,13 @@
     <published>2026-12-17T19:46:43Z</published>
     <updated>2026-12-17T19:46:43Z</updated>
     <summary>WeAreDevelopers World Congress 2027 — San Jose, CA (USA) — 28/09/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:35420a9fd6547259</id>
+    <title>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</title>
+    <link href="https://community2.cncf.io/kcd-guadalajara/"/>
+    <published>2026-12-17T19:46:43Z</published>
+    <updated>2026-12-17T19:46:43Z</updated>
+    <summary>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</summary>
   </entry>
 </feed>

@@ -2,11 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-18T17:44:54Z</updated>
+  <updated>2026-12-20T19:22:43Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:65a3c20f57e1572a</id>
+    <title>DevBcn — Barcelona Developers Conference — Barcelona (Spain) — 06/07/2027</title>
+    <link href="https://www.devbcn.com/"/>
+    <published>2026-12-20T19:22:43Z</published>
+    <updated>2026-12-20T19:22:43Z</updated>
+    <summary>DevBcn — Barcelona Developers Conference — Barcelona (Spain) — 06/07/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:07533db9a13f22bf</id>
+    <title>Wome'nTech — Vicenza (Italy) — 12/05/2027</title>
+    <link href="https://women-tech.it"/>
+    <published>2026-12-20T19:22:43Z</published>
+    <updated>2026-12-20T19:22:43Z</updated>
+    <summary>Wome'nTech — Vicenza (Italy) — 12/05/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:f9990c6253c23353</id>
     <title>DataCraft 2027 — Tel Aviv (Israel) — 31/03/2027</title>
@@ -230,21 +246,5 @@
     <published>2026-12-17T19:46:43Z</published>
     <updated>2026-12-17T19:46:43Z</updated>
     <summary>Global Power Platform &amp; Agent Bootcamp Online 2027 — Online — 19/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:3e9152f6795b527e</id>
-    <title>WeAreDevelopers World Congress 2027 — San Jose, CA (USA) — 28/09/2027</title>
-    <link href="https://wearedevelopers.us"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>WeAreDevelopers World Congress 2027 — San Jose, CA (USA) — 28/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:35420a9fd6547259</id>
-    <title>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</title>
-    <link href="https://community2.cncf.io/kcd-guadalajara/"/>
-    <published>2026-12-17T19:46:43Z</published>
-    <updated>2026-12-17T19:46:43Z</updated>
-    <summary>KCD Guadalajara — Guadalajara (Mexico) — 24/04/2027</summary>
   </entry>
 </feed>

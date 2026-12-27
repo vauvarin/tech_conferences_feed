@@ -2,11 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-23T19:05:14Z</updated>
+  <updated>2026-12-27T13:31:30Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:ffe76207b5ddc80a</id>
+    <title>Tenerife Winter Sessions 2027 — Online — 30/01/2027</title>
+    <link href="https://www.linkedin.com/company/guarandinga-tech"/>
+    <published>2026-12-27T13:31:30Z</published>
+    <updated>2026-12-27T13:31:30Z</updated>
+    <summary>Tenerife Winter Sessions 2027 — Online — 30/01/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:80e8bf011d965ab1</id>
+    <title>ThunderSec — Mesa, AZ (USA) — 05/03/2027</title>
+    <link href="https://partiful.com/e/g9mjemlXTSVuGhAE6U3k?c=Nujy62su"/>
+    <published>2026-12-27T13:31:30Z</published>
+    <updated>2026-12-27T13:31:30Z</updated>
+    <summary>ThunderSec — Mesa, AZ (USA) — 05/03/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:6ceb43ceda679a95</id>
+    <title>Devopsdays Houston — Houston, TX (USA) — 13/04/2027</title>
+    <link href="https://devopsdays.org/events/2027-houston"/>
+    <published>2026-12-27T13:31:30Z</published>
+    <updated>2026-12-27T13:31:30Z</updated>
+    <summary>Devopsdays Houston — Houston, TX (USA) — 13/04/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:2d59996560279434</id>
+    <title>Global Azure Bulgaria 2027 — Sofia (Bulgaria) — 10/04/2027</title>
+    <link href="https://GlobalAzureBulgaria2027.eventbrite.com"/>
+    <published>2026-12-27T13:31:30Z</published>
+    <updated>2026-12-27T13:31:30Z</updated>
+    <summary>Global Azure Bulgaria 2027 — Sofia (Bulgaria) — 10/04/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:f8566daad02b7108</id>
     <title>TestMass 2027 — Bunnik (Netherlands) — 30/03/2027</title>
@@ -214,37 +246,5 @@
     <published>2026-12-22T19:26:08Z</published>
     <updated>2026-12-22T19:26:08Z</updated>
     <summary>Cyber Resilience &amp; Recovery Summit 2027 — Online — 24/02/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:7bb9265038444565</id>
-    <title>AgenticCon Berlin 2027 — Berlin (Germany) — 02/06/2027</title>
-    <link href="https://agenticcon.com/berlin"/>
-    <published>2026-12-22T19:26:08Z</published>
-    <updated>2026-12-22T19:26:08Z</updated>
-    <summary>AgenticCon Berlin 2027 — Berlin (Germany) — 02/06/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:7506ee2c58a4921f</id>
-    <title>Laracon 2027 — Nashville, TN (USA) — 21/09/2027</title>
-    <link href="https://laravel.com/laracon"/>
-    <published>2026-12-22T19:26:08Z</published>
-    <updated>2026-12-22T19:26:08Z</updated>
-    <summary>Laracon 2027 — Nashville, TN (USA) — 21/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:73a25a422feb4792</id>
-    <title>Dynamics Summit December 2027 — Online — 07/12/2027</title>
-    <link href="https://events.m365-summits.de/DynamicsSummit0708Dezember2027"/>
-    <published>2026-12-22T19:26:08Z</published>
-    <updated>2026-12-22T19:26:08Z</updated>
-    <summary>Dynamics Summit December 2027 — Online — 07/12/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:6f54dc3031e84b08</id>
-    <title>Tesena Fest 2027 — Prague (Czechia) — 06/10/2027</title>
-    <link href="https://www.tesena.com/en/tesena-fest-2027/a-189/"/>
-    <published>2026-12-22T19:26:08Z</published>
-    <updated>2026-12-22T19:26:08Z</updated>
-    <summary>Tesena Fest 2027 — Prague (Czechia) — 06/10/2027</summary>
   </entry>
 </feed>

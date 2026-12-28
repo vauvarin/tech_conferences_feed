@@ -2,11 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-27T13:31:30Z</updated>
+  <updated>2026-12-28T22:37:19Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:65f8d106538f1a36</id>
+    <title>Agentic AI Santo Domingo 2027 — Santo Domingo (Dominican Republic) — 01/01/2027</title>
+    <link href="https://sessionize.com/agentic-ai-santo-domingo/"/>
+    <published>2026-12-28T22:37:19Z</published>
+    <updated>2026-12-28T22:37:19Z</updated>
+    <summary>Agentic AI Santo Domingo 2027 — Santo Domingo (Dominican Republic) — 01/01/2027</summary>
+  </entry>
+  <entry>
+    <id>urn:developers-events:5bcb40308767a71e</id>
+    <title>FOSSY 2027 — Vancouver, BC (Canada) — 05/08/2027</title>
+    <link href="https://sfconservancy.org/fossy"/>
+    <published>2026-12-28T22:37:19Z</published>
+    <updated>2026-12-28T22:37:19Z</updated>
+    <summary>FOSSY 2027 — Vancouver, BC (Canada) — 05/08/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:ffe76207b5ddc80a</id>
     <title>Tenerife Winter Sessions 2027 — Online — 30/01/2027</title>
@@ -230,21 +246,5 @@
     <published>2026-12-22T19:26:08Z</published>
     <updated>2026-12-22T19:26:08Z</updated>
     <summary>t3 CTO Summit Berlin 2027 — Berlin (Germany) — 01/10/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:89c871e1e4844336</id>
-    <title>SOFTECAsia 2027 — Kuala Lumpur (Malaysia) — 07/09/2027</title>
-    <link href="https://mstb.org/softecasia-2027/"/>
-    <published>2026-12-22T19:26:08Z</published>
-    <updated>2026-12-22T19:26:08Z</updated>
-    <summary>SOFTECAsia 2027 — Kuala Lumpur (Malaysia) — 07/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:85aa53daff8b8936</id>
-    <title>Cyber Resilience &amp; Recovery Summit 2027 — Online — 24/02/2027</title>
-    <link href="https://www.securitysummits.com/event/ransomware-resilience-recovery-summit/"/>
-    <published>2026-12-22T19:26:08Z</published>
-    <updated>2026-12-22T19:26:08Z</updated>
-    <summary>Cyber Resilience &amp; Recovery Summit 2027 — Online — 24/02/2027</summary>
   </entry>
 </feed>

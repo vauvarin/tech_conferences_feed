@@ -2,11 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://vauvarin.github.io/tech_conferences_feed/feed.xml</id>
   <title>Developer Conferences : nouveautés</title>
-  <updated>2026-12-28T22:37:19Z</updated>
+  <updated>2026-12-29T17:21:42Z</updated>
   <link rel="self" href="https://vauvarin.github.io/tech_conferences_feed/feed.xml"/>
   <link rel="alternate" href="https://developers.events/"/>
   <rights>Données : developers.events (CC BY-NC 4.0)</rights>
   <author><name>developers.events</name><uri>https://developers.events</uri></author>
+  <entry>
+    <id>urn:developers-events:2a0fa28b7b73b9d1</id>
+    <title>We Shield Cyber 2026 — Dhulikhel (Nepal) — 22/01/2027</title>
+    <link href="https://wsc.kucc.ku.edu.np"/>
+    <published>2026-12-29T17:21:42Z</published>
+    <updated>2026-12-29T17:21:42Z</updated>
+    <summary>We Shield Cyber 2026 — Dhulikhel (Nepal) — 22/01/2027</summary>
+  </entry>
   <entry>
     <id>urn:developers-events:65f8d106538f1a36</id>
     <title>Agentic AI Santo Domingo 2027 — Santo Domingo (Dominican Republic) — 01/01/2027</title>
@@ -238,13 +246,5 @@
     <published>2026-12-22T19:26:08Z</published>
     <updated>2026-12-22T19:26:08Z</updated>
     <summary>Testear.la 2027 — Buenos Aires (Argentina) — 09/09/2027</summary>
-  </entry>
-  <entry>
-    <id>urn:developers-events:967204020eebc5a6</id>
-    <title>t3 CTO Summit Berlin 2027 — Berlin (Germany) — 01/10/2027</title>
-    <link href="https://www.t3-summit.com/"/>
-    <published>2026-12-22T19:26:08Z</published>
-    <updated>2026-12-22T19:26:08Z</updated>
-    <summary>t3 CTO Summit Berlin 2027 — Berlin (Germany) — 01/10/2027</summary>
   </entry>
 </feed>
